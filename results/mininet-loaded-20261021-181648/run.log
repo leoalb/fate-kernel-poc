@@ -1,0 +1,141 @@
+kernel 7.0.0-38-generic; output <repo>/results/mininet-loaded-20261021-181648
+
+=================== pilot (15 s) ===================
+DCTCP     flows done 306  AFCT short 78.2 ms  p99 419.2 ms  AFCT long 2.21 s  queue max/p95/mean 60/15/3.9 pkts
+FATE      flows done 306  AFCT short 70.3 ms  p99 205.4 ms  AFCT long 2.26 s  queue max/p95/mean 29/13/3.3 pkts
+pilot OK
+
+=================== batch ===================
+[ok] DCTCP seed=42 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=dctcp/seed=42
+[ok] FA-DCTCP seed=42 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fadctcp/seed=42
+[ok] OASIS seed=42 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=oasis/seed=42
+[ok] FATE seed=42 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fate/seed=42
+[ok] DCTCP seed=43 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=dctcp/seed=43
+[ok] FA-DCTCP seed=43 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fadctcp/seed=43
+[ok] OASIS seed=43 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=oasis/seed=43
+[ok] FATE seed=43 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fate/seed=43
+[ok] DCTCP seed=44 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=dctcp/seed=44
+[ok] FA-DCTCP seed=44 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fadctcp/seed=44
+[ok] OASIS seed=44 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=oasis/seed=44
+[ok] FATE seed=44 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fate/seed=44
+[ok] DCTCP seed=45 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=dctcp/seed=45
+[ok] FA-DCTCP seed=45 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fadctcp/seed=45
+[ok] OASIS seed=45 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=oasis/seed=45
+[ok] FATE seed=45 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fate/seed=45
+[ok] DCTCP seed=46 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=dctcp/seed=46
+[ok] FA-DCTCP seed=46 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fadctcp/seed=46
+[ok] OASIS seed=46 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=oasis/seed=46
+[ok] FATE seed=46 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fate/seed=46
+[ok] DCTCP seed=47 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=dctcp/seed=47
+[ok] FA-DCTCP seed=47 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fadctcp/seed=47
+[ok] OASIS seed=47 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=oasis/seed=47
+[ok] FATE seed=47 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fate/seed=47
+[ok] DCTCP seed=48 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=dctcp/seed=48
+[ok] FA-DCTCP seed=48 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fadctcp/seed=48
+[ok] OASIS seed=48 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=oasis/seed=48
+[ok] FATE seed=48 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fate/seed=48
+[ok] DCTCP seed=49 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=dctcp/seed=49
+[ok] FA-DCTCP seed=49 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fadctcp/seed=49
+[ok] OASIS seed=49 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=oasis/seed=49
+[ok] FATE seed=49 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fate/seed=49
+[ok] DCTCP seed=50 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=dctcp/seed=50
+[ok] FA-DCTCP seed=50 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fadctcp/seed=50
+[ok] OASIS seed=50 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=oasis/seed=50
+[ok] FATE seed=50 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fate/seed=50
+[ok] DCTCP seed=51 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=dctcp/seed=51
+[ok] FA-DCTCP seed=51 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fadctcp/seed=51
+[ok] OASIS seed=51 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=oasis/seed=51
+[ok] FATE seed=51 -> <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fate/seed=51
+runs: 40, failures: 0
+
+=================== per-run sanity gate ===================
+protocol=dctcp/seed=42             DCTCP     flows done 612  AFCT short 67.8 ms  p99 402.3 ms  AFCT long 2.25 s  queue max/p95/mean 58/13/3.6 pkts
+protocol=dctcp/seed=43             DCTCP     flows done 612  AFCT short 76.8 ms  p99 526.1 ms  AFCT long 1.92 s  queue max/p95/mean 76/16/4.0 pkts
+protocol=dctcp/seed=44             DCTCP     flows done 612  AFCT short 56.9 ms  p99 165.1 ms  AFCT long 2.08 s  queue max/p95/mean 28/11/2.7 pkts
+protocol=dctcp/seed=45             DCTCP     flows done 612  AFCT short 81.6 ms  p99 703.1 ms  AFCT long 1.79 s  queue max/p95/mean 72/18/4.0 pkts
+protocol=dctcp/seed=46             DCTCP     flows done 612  AFCT short 78.9 ms  p99 643.9 ms  AFCT long 1.64 s  queue max/p95/mean 85/17/4.1 pkts
+protocol=dctcp/seed=47             DCTCP     flows done 612  AFCT short 57.6 ms  p99 351.1 ms  AFCT long 2.03 s  queue max/p95/mean 44/10/2.8 pkts
+protocol=dctcp/seed=48             DCTCP     flows done 612  AFCT short 84.2 ms  p99 508.0 ms  AFCT long 1.92 s  queue max/p95/mean 70/18/3.9 pkts
+protocol=dctcp/seed=49             DCTCP     flows done 612  AFCT short 59.7 ms  p99 209.4 ms  AFCT long 2.10 s  queue max/p95/mean 42/11/2.8 pkts
+protocol=dctcp/seed=50             DCTCP     flows done 612  AFCT short 73.7 ms  p99 502.4 ms  AFCT long 1.80 s  queue max/p95/mean 71/15/3.7 pkts
+protocol=dctcp/seed=51             DCTCP     flows done 612  AFCT short 66.9 ms  p99 338.4 ms  AFCT long 2.17 s  queue max/p95/mean 50/12/3.5 pkts
+protocol=fadctcp/seed=42           FA-DCTCP  flows done 612  AFCT short 70.7 ms  p99 468.4 ms  AFCT long 2.26 s  queue max/p95/mean 56/14/3.7 pkts
+protocol=fadctcp/seed=43           FA-DCTCP  flows done 612  AFCT short 86.6 ms  p99 593.0 ms  AFCT long 1.98 s  queue max/p95/mean 82/18/4.7 pkts
+protocol=fadctcp/seed=44           FA-DCTCP  flows done 612  AFCT short 59.7 ms  p99 191.4 ms  AFCT long 2.08 s  queue max/p95/mean 25/12/2.9 pkts
+protocol=fadctcp/seed=45           FA-DCTCP  flows done 612  AFCT short 80.2 ms  p99 531.5 ms  AFCT long 1.86 s  queue max/p95/mean 81/22/4.4 pkts
+protocol=fadctcp/seed=46           FA-DCTCP  flows done 612  AFCT short 85.3 ms  p99 715.2 ms  AFCT long 1.66 s  queue max/p95/mean 87/20/4.6 pkts
+protocol=fadctcp/seed=47           FA-DCTCP  flows done 612  AFCT short 62.8 ms  p99 379.8 ms  AFCT long 2.06 s  queue max/p95/mean 57/12/3.1 pkts
+protocol=fadctcp/seed=48           FA-DCTCP  flows done 612  AFCT short 97.4 ms  p99 706.3 ms  AFCT long 1.92 s  queue max/p95/mean 80/28/4.8 pkts
+protocol=fadctcp/seed=49           FA-DCTCP  flows done 612  AFCT short 63.9 ms  p99 298.1 ms  AFCT long 2.12 s  queue max/p95/mean 50/12/3.3 pkts
+protocol=fadctcp/seed=50           FA-DCTCP  flows done 612  AFCT short 65.8 ms  p99 363.3 ms  AFCT long 1.84 s  queue max/p95/mean 52/14/3.4 pkts
+protocol=fadctcp/seed=51           FA-DCTCP  flows done 612  AFCT short 76.1 ms  p99 544.0 ms  AFCT long 2.18 s  queue max/p95/mean 60/15/4.0 pkts
+protocol=fate/seed=42              FATE      flows done 612  AFCT short 65.4 ms  p99 392.3 ms  AFCT long 2.23 s  queue max/p95/mean 49/13/3.4 pkts
+protocol=fate/seed=43              FATE      flows done 612  AFCT short 79.4 ms  p99 528.2 ms  AFCT long 1.96 s  queue max/p95/mean 75/17/4.1 pkts
+protocol=fate/seed=44              FATE      flows done 612  AFCT short 60.2 ms  p99 209.1 ms  AFCT long 2.09 s  queue max/p95/mean 26/11/2.8 pkts
+protocol=fate/seed=45              FATE      flows done 612  AFCT short 82.7 ms  p99 620.8 ms  AFCT long 1.85 s  queue max/p95/mean 68/18/4.0 pkts
+protocol=fate/seed=46              FATE      flows done 612  AFCT short 85.0 ms  p99 702.9 ms  AFCT long 1.61 s  queue max/p95/mean 83/22/4.8 pkts
+protocol=fate/seed=47              FATE      flows done 612  AFCT short 55.9 ms  p99 172.8 ms  AFCT long 2.06 s  queue max/p95/mean 32/11/2.7 pkts
+protocol=fate/seed=48              FATE      flows done 612  AFCT short 79.1 ms  p99 464.8 ms  AFCT long 1.95 s  queue max/p95/mean 75/17/3.8 pkts
+protocol=fate/seed=49              FATE      flows done 612  AFCT short 58.4 ms  p99 198.5 ms  AFCT long 2.15 s  queue max/p95/mean 25/11/2.8 pkts
+protocol=fate/seed=50              FATE      flows done 612  AFCT short 64.0 ms  p99 309.9 ms  AFCT long 1.83 s  queue max/p95/mean 41/13/3.1 pkts
+protocol=fate/seed=51              FATE      flows done 612  AFCT short 66.6 ms  p99 377.2 ms  AFCT long 2.20 s  queue max/p95/mean 51/13/3.6 pkts
+protocol=oasis/seed=42             OASIS     flows done 612  AFCT short 69.4 ms  p99 387.2 ms  AFCT long 2.24 s  queue max/p95/mean 55/14/3.5 pkts
+protocol=oasis/seed=43             OASIS     flows done 612  AFCT short 83.1 ms  p99 626.2 ms  AFCT long 1.93 s  queue max/p95/mean 85/19/4.6 pkts
+protocol=oasis/seed=44             OASIS     flows done 612  AFCT short 57.4 ms  p99 190.6 ms  AFCT long 2.12 s  queue max/p95/mean 31/11/2.8 pkts
+protocol=oasis/seed=45             OASIS     flows done 612  AFCT short 77.6 ms  p99 560.7 ms  AFCT long 1.84 s  queue max/p95/mean 69/18/3.8 pkts
+protocol=oasis/seed=46             OASIS     flows done 612  AFCT short 87.0 ms  p99 703.7 ms  AFCT long 1.59 s  queue max/p95/mean 80/23/4.8 pkts
+protocol=oasis/seed=47             OASIS     flows done 612  AFCT short 52.9 ms  p99 176.1 ms  AFCT long 2.04 s  queue max/p95/mean 28/10/2.6 pkts
+protocol=oasis/seed=48             OASIS     flows done 612  AFCT short 68.9 ms  p99 404.7 ms  AFCT long 1.97 s  queue max/p95/mean 69/13/3.2 pkts
+protocol=oasis/seed=49             OASIS     flows done 612  AFCT short 58.2 ms  p99 188.3 ms  AFCT long 2.14 s  queue max/p95/mean 28/11/2.9 pkts
+protocol=oasis/seed=50             OASIS     flows done 612  AFCT short 73.8 ms  p99 488.0 ms  AFCT long 1.82 s  queue max/p95/mean 100/17/4.2 pkts
+protocol=oasis/seed=51             OASIS     flows done 612  AFCT short 68.7 ms  p99 337.2 ms  AFCT long 2.19 s  queue max/p95/mean 53/13/3.5 pkts
+runs with problems: 0
+
+=================== paired comparison vs DCTCP ===================
+seeds per protocol: dctcp=10, fadctcp=10, fate=10, oasis=10
+
+| protocol | flows done (mean) | bad CC | queue mean / max (pkts) | afct_short_ms | median_short_ms | p95_short_ms | p99_short_ms | afct_long_s | thr_long_mbps |
+|---|---|---|---|---|---|---|---|---|---|
+| dctcp | 612 | 0 | 3.5 / 85 | 70.4 | 39.8 | 204 | 435 | 1.97 | 23.1 |
+| fadctcp | 612 | 0 | 3.9 / 87 | 74.8 | 41.9 | 241 | 479 | 2 | 22.8 |
+| fate | 612 | 0 | 3.5 / 83 | 69.7 | 40.3 | 213 | 397 | 1.99 | 22.9 |
+| oasis | 612 | 0 | 3.6 / 100 | 69.7 | 39 | 207 | 406 | 1.99 | 23 |
+
+Relative change vs DCTCP (negative = faster / lower), mean over paired seeds, 95 % CI:
+
+| protocol | n | afct_short_ms | median_short_ms | p95_short_ms | p99_short_ms | afct_long_s | thr_long_mbps |
+|---|---|---|---|---|---|---|---|
+| fadctcp | 10 | +6.3% ±5.6 | +5.3% ±6.8 | +16.5% ±18.2 | +15.5% ±19.8 | +1.4% ±0.9 | -1.2% ±1.1 |
+| fate | 10 | -1.0% ±4.4 | +1.6% ±4.7 | +4.6% ±14.3 | -6.9% ±16.4 | +1.2% ±1.1 | -0.8% ±1.4 |
+| oasis | 10 | -0.9% ±5.9 | -1.8% ±3.7 | +5.1% ±20.2 | -6.4% ±14.5 | +0.9% ±1.3 | -0.7% ±1.4 |
+
+Per-seed AFCT short change vs baseline (%):
+  fadctcp   s42:+4.3  s43:+12.7  s44:+4.9  s45:-1.7  s46:+8.1  s47:+9.0  s48:+15.6  s49:+7.1  s50:-10.7  s51:+13.8
+  fate      s42:-3.5  s43:+3.4  s44:+5.9  s45:+1.4  s46:+7.8  s47:-2.9  s48:-6.1  s49:-2.3  s50:-13.1  s51:-0.4
+  oasis     s42:+2.3  s43:+8.1  s44:+0.9  s45:-5.0  s46:+10.2  s47:-8.2  s48:-18.2  s49:-2.5  s50:+0.2  s51:+2.8
+
+=================== paired comparison vs FA-DCTCP (prediction vs reactive classification) ===================
+seeds per protocol: dctcp=10, fadctcp=10, fate=10, oasis=10
+
+| protocol | flows done (mean) | bad CC | queue mean / max (pkts) | afct_short_ms | median_short_ms | p95_short_ms | p99_short_ms | afct_long_s | thr_long_mbps |
+|---|---|---|---|---|---|---|---|---|---|
+| dctcp | 612 | 0 | 3.5 / 85 | 70.4 | 39.8 | 204 | 435 | 1.97 | 23.1 |
+| fadctcp | 612 | 0 | 3.9 / 87 | 74.8 | 41.9 | 241 | 479 | 2 | 22.8 |
+| fate | 612 | 0 | 3.5 / 83 | 69.7 | 40.3 | 213 | 397 | 1.99 | 22.9 |
+| oasis | 612 | 0 | 3.6 / 100 | 69.7 | 39 | 207 | 406 | 1.99 | 23 |
+
+Relative change vs FA-DCTCP (negative = faster / lower), mean over paired seeds, 95 % CI:
+
+| protocol | n | afct_short_ms | median_short_ms | p95_short_ms | p99_short_ms | afct_long_s | thr_long_mbps |
+|---|---|---|---|---|---|---|---|
+| dctcp | 10 | -5.4% ±5.4 | -4.4% ±6.2 | -10.0% ±15.4 | -8.2% ±17.9 | -1.4% ±0.9 | +1.3% ±1.1 |
+| fate | 10 | -6.6% ±4.9 | -3.1% ±5.3 | -8.3% ±10.9 | -17.0% ±15.6 | -0.2% ±1.0 | +0.4% ±1.1 |
+| oasis | 10 | -6.3% ±7.9 | -6.4% ±4.8 | -6.9% ±18.5 | -14.5% ±19.9 | -0.5% ±1.5 | +0.6% ±1.5 |
+
+Per-seed AFCT short change vs baseline (%):
+  dctcp     s42:-4.1  s43:-11.3  s44:-4.7  s45:+1.7  s46:-7.5  s47:-8.2  s48:-13.5  s49:-6.6  s50:+12.0  s51:-12.1
+  fate      s42:-7.4  s43:-8.3  s44:+0.9  s45:+3.1  s46:-0.2  s47:-10.9  s48:-18.8  s49:-8.7  s50:-2.7  s51:-12.5
+  oasis     s42:-1.9  s43:-4.1  s44:-3.9  s45:-3.3  s46:+2.0  s47:-15.8  s48:-29.3  s49:-9.0  s50:+12.2  s51:-9.7
+
+results in <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z
+note: CC modules stay loaded (leaked references from earlier failed default-CC sysctls; harmless, cleared by reboot)

@@ -1,0 +1,19 @@
+# Batch for the GPT replay: every protocol on the same replay window for each seed.
+#   sudo scripts/mininet_replay.sh      (pilot gate first; ~2.5 min per run, 8 seeds x 4 protocols ~ 80 min)
+# TCP/cubic is not included (RED drops non-ECT packets, SYNs included; see docs/RESULTS-MININET.md).
+config: mininet/configs/gpt-replay.yml
+protocols:
+  - DCTCP
+  - FA-DCTCP
+  - OASIS
+  - FATE
+seeds:
+  - 42
+  - 43
+  - 44
+  - 45
+  - 46
+  - 47
+  - 48
+  - 49
+output_root: results/mininet-replay

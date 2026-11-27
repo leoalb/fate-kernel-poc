@@ -1,0 +1,20 @@
+# Apply these changes inside Linux kernel source tree.
+
+# net/ipv4/Kconfig
+config TCP_CONG_FADCTCP
+	tristate "FA-DCTCP"
+	depends on INET
+	default n
+	help
+	  Flow-Aware DCTCP congestion control.
+
+config TCP_CONG_OASIS
+	tristate "OASIS"
+	depends on INET
+	default n
+	help
+	  Oracle-assisted FA-DCTCP congestion control.
+
+# net/ipv4/Makefile
+obj-$(CONFIG_TCP_CONG_FADCTCP) += tcp_fadctcp.o
+obj-$(CONFIG_TCP_CONG_OASIS) += tcp_oasis.o

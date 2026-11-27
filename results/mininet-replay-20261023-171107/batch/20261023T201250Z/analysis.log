@@ -1,0 +1,7 @@
+{
+  "runs": 32,
+  "output_dir": "<repo>/results/mininet-replay-20261023-171107/batch/20261023T201250Z/analysis",
+  "plots": true,
+  "error_bars": "ci",
+  "confidence": 0.95
+}

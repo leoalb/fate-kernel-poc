@@ -1,0 +1,8 @@
+PASS no mark                    cc=fate is_short=0 from_mark=0 (expected 0/0)
+PASS mark LONG (1)              cc=fate is_short=0 from_mark=1 (expected 0/1)
+PASS mark SHORT (2)             cc=fate is_short=1 from_mark=1 (expected 1/1)
+PASS mark invalid class (3)     cc=fate is_short=0 from_mark=0 (expected 0/0)
+PASS foreign mark bits only     cc=fate is_short=0 from_mark=0 (expected 0/0)
+PASS SHORT + foreign bits       cc=fate is_short=1 from_mark=1 (expected 1/1)
+PASS LONG + foreign bits        cc=fate is_short=0 from_mark=1 (expected 0/1)
+counters: pred_short=2 pred_long=2 unknown=10 demoted=0

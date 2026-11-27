@@ -1,0 +1,117 @@
+*** GPT replay: 8 senders, 120 s
+*** Creating network
+*** Adding hosts:
+h1 h2 h3 h4 h5 h6 h7 h8 hsink 
+*** Adding switches:
+s1 
+*** Adding links:
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h1, s1) (100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h2, s1) (100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h3, s1) (100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h4, s1) (100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h5, s1) (100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h6, s1) (100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h7, s1) (100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h8, s1) (100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(hsink, s1) 
+*** Configuring hosts
+h1 h2 h3 h4 h5 h6 h7 h8 hsink 
+*** Starting network
+*** Starting controller
+
+*** Starting 1 switches
+s1 ...(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(100.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+
+*** GPT replay window: {"workload": "gpt-replay", "senders": 8, "window_start_trace_s": 110, "window_trace_s": 10, "dilation": 12, "replay_s": 120, "max_flow_bytes": 20000000, "load_band_mbps": [50, 95], "eligible_slots": 8, "flows": 805, "flows_long_label": 450, "flows_dropped_over_cap": 2, "bytes_dropped_over_cap": 257595804, "bytes_offered": 1131636702, "offered_mbps": 75.44, "flows_per_s": 6.71}
+*** Planned flows: 805
+*** Stopping network
+*** Stopping 0 controllers
+
+*** Stopping 9 links
+.........
+*** Stopping 1 switches
+s1 
+*** Stopping 9 hosts
+h1 h2 h3 h4 h5 h6 h7 h8 hsink 
+*** Done
+{
+  "cc_algo": "fate",
+  "protocol": "FATE",
+  "seed": 49,
+  "link_speed": "100Mbit",
+  "rtt_ms": 1.0,
+  "k_packets": 5,
+  "buffer_bytes": 4194304,
+  "max_queue_size": 1000,
+  "duration_s": 120,
+  "workload": {
+    "workload": "gpt-replay",
+    "senders": 8,
+    "window_start_trace_s": 110,
+    "window_trace_s": 10,
+    "dilation": 12,
+    "replay_s": 120,
+    "max_flow_bytes": 20000000,
+    "load_band_mbps": [
+      50,
+      95
+    ],
+    "eligible_slots": 8,
+    "flows": 805,
+    "flows_long_label": 450,
+    "flows_dropped_over_cap": 2,
+    "bytes_dropped_over_cap": 257595804,
+    "bytes_offered": 1131636702,
+    "offered_mbps": 75.44,
+    "flows_per_s": 6.71
+  },
+  "short_flow_count": 355,
+  "long_flow_count": 450,
+  "afct_short_s": 0.009555734064788733,
+  "p95_fct_short_s": 0.022437453400000036,
+  "p99_fct_short_s": 0.06774670149999994,
+  "afct_long_s": 0.8302412536466667,
+  "throughput_short_mbps": 1.0706257415846894,
+  "throughput_long_mbps": 34.98002708624229,
+  "flow_results_csv": "<repo>/results/mininet-replay-20261023-171107/batch/20261023T201250Z/protocol=fate/seed=49/flow_results.csv",
+  "queue_occupancy_csv": "<repo>/results/mininet-replay-20261023-171107/batch/20261023T201250Z/protocol=fate/seed=49/queue_occupancy.csv",
+  "fate": {
+    "mode": "predicted",
+    "tagged_flows": 805,
+    "long_flows_predicted_short": 0,
+    "short_flows_predicted_long": 0,
+    "mark_failures": 0,
+    "predict_us_mean": 39.94064596273292,
+    "predict_us_p99": 171.46600000000058,
+    "mark_us_mean": 8.601900621118013,
+    "kernel_counters": {
+      "stat_pred_short": 3219,
+      "stat_pred_long": 4351,
+      "stat_unknown": 7570,
+      "stat_demoted": 0
+    }
+  },
+  "cc_check": {
+    "expected_cc": "fate",
+    "flows_with_other_cc_or_no_ecn": 0,
+    "examples": []
+  }
+}

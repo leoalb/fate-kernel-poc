@@ -1,0 +1,7 @@
+{
+  "runs": 40,
+  "output_dir": "<repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/analysis",
+  "plots": true,
+  "error_bars": "ci",
+  "confidence": 0.95
+}

@@ -1,0 +1,1 @@
+[ 4161.712167] tcp_fate: per-socket state 32 of 104 bytes (ICSK_CA_PRIV_SIZE)

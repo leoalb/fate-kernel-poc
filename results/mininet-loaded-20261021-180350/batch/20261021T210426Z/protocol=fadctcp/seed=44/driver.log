@@ -1,0 +1,107 @@
+*** Creating network
+*** Adding hosts:
+h1 h2 h3 h4 h5 h6 h7 h8 h9 h10 h11 h12 hsink 
+*** Adding switches:
+s1 
+*** Adding links:
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h1, s1) (50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h2, s1) (50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h3, s1) (50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h4, s1) (50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h5, s1) (50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h6, s1) (50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h7, s1) (50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h8, s1) (50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h9, s1) (50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h10, s1) (50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h11, s1) (50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h12, s1) (50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(hsink, s1) 
+*** Configuring hosts
+h1 h2 h3 h4 h5 h6 h7 h8 h9 h10 h11 h12 hsink 
+*** Starting network
+*** Starting controller
+
+*** Starting 1 switches
+s1 ...(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(50.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+
+*** Planned flows: 612
+Exception in thread Thread-45 (_runner):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "<repo>/mininet/fadctcp_dumbbell.py", line 665, in _runner
+    r = run_flow(net, fl, helper_paths, out_dir, long_sem, args)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/mininet/fadctcp_dumbbell.py", line 462, in run_flow
+    receiver.wait(timeout=5)
+  File "/usr/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2045, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['mnexec', '-da', '163430', 'python3', '<repo>/results/mininet-loaded-20261021-180350/batch/20261021T210426Z/protocol=fadctcp/seed=44/flow_receiver.py', '--port', '30001', '--cc', 'fadctcp']' timed out after 5 seconds
+*** Stopping network
+*** Stopping 0 controllers
+
+*** Stopping 13 links
+.............
+*** Stopping 1 switches
+s1 
+*** Stopping 13 hosts
+h1 h2 h3 h4 h5 h6 h7 h8 h9 h10 h11 h12 hsink 
+*** Done
+{
+  "cc_algo": "fadctcp",
+  "protocol": "FA-DCTCP",
+  "seed": 44,
+  "link_speed": "50Mbit",
+  "rtt_ms": 1.0,
+  "k_packets": 5,
+  "buffer_bytes": 4194304,
+  "max_queue_size": 1000,
+  "duration_s": 30.0,
+  "short_flow_count": 600,
+  "long_flow_count": 11,
+  "afct_short_s": 0.05767202775166666,
+  "p95_fct_short_s": 0.14641348164999998,
+  "p99_fct_short_s": 0.2036454228699999,
+  "afct_long_s": 1.9154976932727272,
+  "throughput_short_mbps": 23.970937214569275,
+  "throughput_long_mbps": 24.19435705447921,
+  "flow_results_csv": "<repo>/results/mininet-loaded-20261021-180350/batch/20261021T210426Z/protocol=fadctcp/seed=44/flow_results.csv",
+  "queue_occupancy_csv": "<repo>/results/mininet-loaded-20261021-180350/batch/20261021T210426Z/protocol=fadctcp/seed=44/queue_occupancy.csv",
+  "cc_check": {
+    "expected_cc": "fadctcp",
+    "flows_with_other_cc_or_no_ecn": 0,
+    "examples": []
+  }
+}

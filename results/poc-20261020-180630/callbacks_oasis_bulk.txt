@@ -1,0 +1,1 @@
+cc=oasis class=0 bytes=1068236800 secs=10.000 mbps=854.6 retrans=0 cwnd=46 is_short=0 demoted=0 alpha_mean_q10=65 alpha_p50_q10=52 alpha_p90_q10=122 alpha_last_q10=39 cc_end=oasis ecn=1 ecn_seen=0

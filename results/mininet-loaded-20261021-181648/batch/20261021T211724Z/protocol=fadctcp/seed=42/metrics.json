@@ -1,0 +1,26 @@
+{
+  "cc_algo": "fadctcp",
+  "protocol": "FA-DCTCP",
+  "seed": 42,
+  "link_speed": "50Mbit",
+  "rtt_ms": 1.0,
+  "k_packets": 5,
+  "buffer_bytes": 4194304,
+  "max_queue_size": 1000,
+  "duration_s": 30.0,
+  "short_flow_count": 600,
+  "long_flow_count": 12,
+  "afct_short_s": 0.07068408728166667,
+  "p95_fct_short_s": 0.19004848024999985,
+  "p99_fct_short_s": 0.46844913487999995,
+  "afct_long_s": 2.260009249,
+  "throughput_short_mbps": 22.560507168113283,
+  "throughput_long_mbps": 19.92219190557616,
+  "flow_results_csv": "<repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fadctcp/seed=42/flow_results.csv",
+  "queue_occupancy_csv": "<repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=fadctcp/seed=42/queue_occupancy.csv",
+  "cc_check": {
+    "expected_cc": "fadctcp",
+    "flows_with_other_cc_or_no_ecn": 0,
+    "examples": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "cc_algo": "oasis",
+  "protocol": "OASIS",
+  "seed": 42,
+  "link_speed": "50Mbit",
+  "rtt_ms": 1.0,
+  "k_packets": 5,
+  "buffer_bytes": 4194304,
+  "max_queue_size": 1000,
+  "duration_s": 30.0,
+  "short_flow_count": 600,
+  "long_flow_count": 12,
+  "afct_short_s": 0.08182906786666667,
+  "p95_fct_short_s": 0.23423466664999995,
+  "p99_fct_short_s": 0.5994823381099998,
+  "afct_long_s": 2.2400493224166667,
+  "throughput_short_mbps": 22.316443412315117,
+  "throughput_long_mbps": 20.353245435077007,
+  "flow_results_csv": "<repo>/results/mininet-loaded-20261021-180350/batch/20261021T210426Z/protocol=oasis/seed=42/flow_results.csv",
+  "queue_occupancy_csv": "<repo>/results/mininet-loaded-20261021-180350/batch/20261021T210426Z/protocol=oasis/seed=42/queue_occupancy.csv",
+  "cc_check": {
+    "expected_cc": "oasis",
+    "flows_with_other_cc_or_no_ecn": 0,
+    "examples": []
+  }
+}

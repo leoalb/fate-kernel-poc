@@ -1,0 +1,6 @@
+Attaching 3 probes...
+
+
+@init_ns: count 40400, average 483, total 19536275
+
+

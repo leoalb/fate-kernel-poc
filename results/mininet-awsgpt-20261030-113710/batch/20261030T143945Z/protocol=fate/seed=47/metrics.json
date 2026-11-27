@@ -1,0 +1,67 @@
+{
+  "cc_algo": "fate",
+  "protocol": "FATE",
+  "seed": 47,
+  "link_speed": "100Mbit",
+  "rtt_ms": 1.0,
+  "k_packets": 5,
+  "buffer_bytes": 4194304,
+  "max_queue_size": 1000,
+  "duration_s": 142.01,
+  "workload": {
+    "workload": "gpt-replay-run",
+    "truncated_at_s": null,
+    "run": "pid23033",
+    "runs_available": 9,
+    "senders": 1,
+    "dilation": 2,
+    "idle_skipped_s": 89.0,
+    "flows_in_idle_phase_skipped": 10,
+    "max_flow_bytes": 0,
+    "replay_s": 142.01,
+    "flows": 1586,
+    "flows_long_label": 1014,
+    "flows_dropped_over_cap": 0,
+    "bytes_dropped_over_cap": 0,
+    "bytes_offered": 1145681050,
+    "offered_mbps": 64.54,
+    "flows_per_s": 11.17
+  },
+  "short_flow_count": 572,
+  "long_flow_count": 1014,
+  "afct_short_s": 0.028392351173854375,
+  "p95_fct_short_s": 0.057770931720733644,
+  "p99_fct_short_s": 0.29723146438598586,
+  "afct_long_s": 4.191870488358672,
+  "throughput_short_mbps": 3.3326836614318833,
+  "throughput_long_mbps": 13.807384237697086,
+  "flow_results_csv": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=47/flow_results.csv",
+  "queue_occupancy_csv": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=47/queue_occupancy.csv",
+  "fate": {
+    "mode": "predicted",
+    "tagged_flows": 1586,
+    "long_flows_predicted_short": 5,
+    "short_flows_predicted_long": 13,
+    "mark_failures": 0,
+    "predict_us_mean": 35.64166393442623,
+    "predict_us_p99": 110.24135000000017,
+    "mark_us_mean": 6.678694199243379,
+    "kernel_counters": {
+      "stat_pred_short": 3223,
+      "stat_pred_long": 8203,
+      "stat_unknown": 11426,
+      "stat_demoted": 1
+    }
+  },
+  "start_lag_s": {
+    "p50": 0.0002,
+    "p99": 0.0004,
+    "max": 0.0021,
+    "flows_over_1s": 0
+  },
+  "cc_check": {
+    "expected_cc": "fate",
+    "flows_with_other_cc_or_no_ecn": 0,
+    "examples": []
+  }
+}

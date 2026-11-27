@@ -1,0 +1,8 @@
+Matplotlib is building the font cache; this may take a moment.
+{
+  "runs": 15,
+  "output_dir": "<repo>/results/mininet-loaded-20261021-180350/batch/20261021T210426Z/analysis",
+  "plots": true,
+  "error_bars": "ci",
+  "confidence": 0.95
+}

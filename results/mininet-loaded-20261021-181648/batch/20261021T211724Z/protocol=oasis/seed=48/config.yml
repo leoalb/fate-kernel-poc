@@ -1,0 +1,15 @@
+protocol: OASIS
+link_speed: 50Mbit
+rtt_ms: 1.0
+k_packets: 5
+buffer_bytes: 4194304
+max_queue_size: 1000
+short_senders: 10
+long_senders: 2
+short_flows: 600
+long_flows: 12
+short_size: 102400
+long_size: 5242880
+seed: 48
+duration: 30.0
+output_dir: <repo>/results/mininet-loaded-20261021-181648/batch/20261021T211724Z/protocol=oasis/seed=48

@@ -1,0 +1,99 @@
+
+
+++++++++++ CLASSIFICATION MODELS WITH CONTEXT ++++++++++ 
+
+
+--- COMBINED DATASETS: ['awsGPT'] ---
+
+Classification threshold: flows > 102400 bytes = long (1), else short (0)
+
++++CLASS DISTRIBUTION PER WORKLOAD
+     split workload  threshold_bytes  short_label_0_count  long_label_1_count  total_count short_label_0_pct long_label_1_pct
+      test   awsGPT           102400                 4918               12123        17041            0.2886           0.7114
+  training   awsGPT           102400                19789               53657        73446            0.2694           0.7306
+validation   awsGPT           102400                 4142               10894        15036            0.2755           0.7245
+Class distribution saved to: results/xgboost/threshold-102400-awsGPT/with_context/class-distribution-awsGPT-102400-union.csv
+Final feature columns (174): ['cpu_allocations', 'cpu_allocations1', 'cpu_allocations2', 'cpu_allocations3', 'cpu_allocations4', 'cuda_allocations', 'cuda_allocations1', 'cuda_allocations2', 'cuda_allocations3', 'cuda_allocations4', 'cuda_collective', 'cuda_collective1', 'cuda_collective2', 'cuda_collective3', 'cuda_collective4', 'cuda_collective_seen', 'cuda_collective_seen1', 'cuda_collective_seen2', 'cuda_collective_seen3', 'cuda_collective_seen4', 'disk_read_bytes_delta', 'disk_read_bytes_delta1', 'disk_read_bytes_delta2', 'disk_read_bytes_delta3', 'disk_read_bytes_delta4', 'disk_write_bytes_delta', 'disk_write_bytes_delta1', 'disk_write_bytes_delta2', 'disk_write_bytes_delta3', 'disk_write_bytes_delta4', 'dst_ip', 'dst_ip1', 'dst_ip2', 'dst_ip3', 'dst_ip4', 'dst_port', 'dst_port1', 'dst_port2', 'dst_port3', 'dst_port4', 'flow_id', 'flow_id1', 'flow_id2', 'flow_id3', 'flow_id4', 'flow_size1', 'flow_size2', 'flow_size3', 'flow_size4', 'gap_us', 'gap_us1', 'gap_us2', 'gap_us3', 'gap_us4', 'kcache', 'kcache1', 'kcache2', 'kcache3', 'kcache4', 'memavailable_bytes', 'memavailable_bytes1', 'memavailable_bytes2', 'memavailable_bytes3', 'memavailable_bytes4', 'networkin_delta', 'networkin_delta1', 'networkin_delta2', 'networkin_delta3', 'networkin_delta4', 'networkout_delta', 'networkout_delta1', 'networkout_delta2', 'networkout_delta3', 'networkout_delta4', 'sendto', 'sendto1', 'sendto2', 'sendto3', 'sendto4', 'src_port', 'src_port1', 'src_port2', 'src_port3', 'src_port4', 'start_time', 'start_time1', 'start_time2', 'start_time3', 'start_time4', 'start_ts_ns', 'start_ts_ns1', 'start_ts_ns2', 'start_ts_ns3', 'start_ts_ns4', 'stime_ticks_delta', 'stime_ticks_delta1', 'stime_ticks_delta2', 'stime_ticks_delta3', 'stime_ticks_delta4', 'tcp_queue', 'tcp_queue1', 'tcp_queue2', 'tcp_queue3', 'tcp_queue4', 'tcpsendmsg', 'tcpsendmsg1', 'tcpsendmsg2', 'tcpsendmsg3', 'tcpsendmsg4', 'tt_cpu_allocations', 'tt_cpu_allocations1', 'tt_cpu_allocations2', 'tt_cpu_allocations3', 'tt_cpu_allocations4', 'tt_cuda_allocations', 'tt_cuda_allocations1', 'tt_cuda_allocations2', 'tt_cuda_allocations3', 'tt_cuda_allocations4', 'tt_cuda_collective', 'tt_cuda_collective1', 'tt_cuda_collective2', 'tt_cuda_collective3', 'tt_cuda_collective4', 'tt_kcache', 'tt_kcache1', 'tt_kcache2', 'tt_kcache3', 'tt_kcache4', 'tt_sendto', 'tt_sendto1', 'tt_sendto2', 'tt_sendto3', 'tt_sendto4', 'tt_tcp_queue', 'tt_tcp_queue1', 'tt_tcp_queue2', 'tt_tcp_queue3', 'tt_tcp_queue4', 'tt_tcpsendmsg', 'tt_tcpsendmsg1', 'tt_tcpsendmsg2', 'tt_tcpsendmsg3', 'tt_tcpsendmsg4', 'tt_write', 'tt_write1', 'tt_write2', 'tt_write3', 'tt_write4', 'utime_ticks_delta', 'utime_ticks_delta1', 'utime_ticks_delta2', 'utime_ticks_delta3', 'utime_ticks_delta4', 'vmdata_bytes', 'vmdata_bytes1', 'vmdata_bytes2', 'vmdata_bytes3', 'vmdata_bytes4', 'vmrss_bytes', 'vmrss_bytes1', 'vmrss_bytes2', 'vmrss_bytes3', 'vmrss_bytes4', 'vmsize_bytes', 'vmsize_bytes1', 'vmsize_bytes2', 'vmsize_bytes3', 'vmsize_bytes4', 'write', 'write1', 'write2', 'write3', 'write4']
+Training rows: 73446
++++TRAINING
+
+ Using threshold from max F1 scores: 0.6532979011535645
+Accuracy: 0.9991830732783269
+Precision: 0.9993292217108573
+Recall: 0.999552714464096
+F1 Score: 0.9994409555932392
+ROC AUC: 0.9999919496589836
+Log Loss: 0.01239419359516163
+Confusion Matrix: [[19753    36]
+ [   24 53633]]
+Classification Report:               precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     19789
+           1       1.00      1.00      1.00     53657
+
+    accuracy                           1.00     73446
+   macro avg       1.00      1.00      1.00     73446
+weighted avg       1.00      1.00      1.00     73446
+
++++VALIDATION
+
+ Using threshold from max F1 scores: 0.679754376411438
+Accuracy: 0.9643522213354616
+Precision: 0.958399716764029
+Recall: 0.9939416192399486
+F1 Score: 0.9758471521268927
+ROC AUC: 0.9838126157005521
+Log Loss: 0.13288515349922594
+Confusion Matrix: [[ 3672   470]
+ [   66 10828]]
+Classification Report:               precision    recall  f1-score   support
+
+           0       0.98      0.89      0.93      4142
+           1       0.96      0.99      0.98     10894
+
+    accuracy                           0.96     15036
+   macro avg       0.97      0.94      0.95     15036
+weighted avg       0.96      0.96      0.96     15036
+
++++TEST
+
+ Using threshold from max F1 scores: 0.5821460485458374
+Accuracy: 0.9778768851593216
+Precision: 0.9775573263945357
+Recall: 0.9916687288624928
+F1 Score: 0.9845624667294541
+ROC AUC: 0.9908155550919597
+Log Loss: 0.07726461148688664
+Confusion Matrix: [[ 4642   276]
+ [  101 12022]]
+Classification Report:               precision    recall  f1-score   support
+
+           0       0.98      0.94      0.96      4918
+           1       0.98      0.99      0.98     12123
+
+    accuracy                           0.98     17041
+   macro avg       0.98      0.97      0.97     17041
+weighted avg       0.98      0.98      0.98     17041
+
++++TEST WORKLOAD awsGPT
+
+ Using threshold from max F1 scores: 0.5821460485458374
+Accuracy: 0.9778768851593216
+Precision: 0.9775573263945357
+Recall: 0.9916687288624928
+F1 Score: 0.9845624667294541
+ROC AUC: 0.9908155550919597
+Log Loss: 0.07726461148688664
+Confusion Matrix: [[ 4642   276]
+ [  101 12022]]
+Classification Report:               precision    recall  f1-score   support
+
+           0       0.98      0.94      0.96      4918
+           1       0.98      0.99      0.98     12123
+
+    accuracy                           0.98     17041
+   macro avg       0.98      0.97      0.97     17041
+weighted avg       0.98      0.98      0.98     17041
+NaN feature values: 0
+Total feature values: 2965134
+NaN percentage: 0.000000%

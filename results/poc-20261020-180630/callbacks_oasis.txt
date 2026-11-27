@@ -1,0 +1,15 @@
+Attaching 9 probes...
+
+
+@oasis_cwnd_event: count 53893, average 537, total 28950299
+
+@oasis_ssthresh: count 8168, average 1050, total 8584522
+
+@oasis_state: count 16337, average 707, total 11561945
+
+@oasis_update_alpha: count 90330, average 569, total 51411436
+
+
+
+
+

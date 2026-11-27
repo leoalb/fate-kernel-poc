@@ -1,0 +1,146 @@
+*** GPT replay (run): 1 sender(s)
+*** Creating network
+*** Adding hosts:
+h1 hsink 
+*** Adding switches:
+s1 
+*** Adding links:
+(1000.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(1000.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h1, s1) (1000.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(1000.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(hsink, s1) 
+*** Configuring hosts
+h1 hsink 
+*** Starting network
+*** Starting controller
+
+*** Starting 1 switches
+s1 ...(1000.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(1000.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+
+*** GPT replay window: {"workload": "gpt-replay-run", "truncated_at_s": 40, "run": "pid5725", "runs_available": 9, "senders": 1, "dilation": 2, "idle_skipped_s": 93.0, "flows_in_idle_phase_skipped": 12, "max_flow_bytes": 0, "replay_s": 39.58, "flows": 684, "flows_long_label": 519, "flows_dropped_over_cap": 0, "bytes_dropped_over_cap": 0, "bytes_offered": 826580948, "offered_mbps": 167.06, "flows_per_s": 17.28}
+*** Planned flows: 684
+Exception in thread Thread-172 (_runner):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "<repo>/mininet/fadctcp_dumbbell.py", line 706, in _runner
+    r = run_flow(net, fl, helper_paths, out_dir, long_sem, args)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/mininet/fadctcp_dumbbell.py", line 467, in run_flow
+    receiver.wait(timeout=5)
+  File "/usr/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2045, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['mnexec', '-da', '1019977', 'python3', '<repo>/results/mininet-awsgpt-20261029-154553/pilot/DCTCP/flow_receiver.py', '--port', '30120', '--cc', 'dctcp']' timed out after 5 seconds
+Exception in thread Thread-97 (_runner):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "<repo>/mininet/fadctcp_dumbbell.py", line 706, in _runner
+    r = run_flow(net, fl, helper_paths, out_dir, long_sem, args)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/mininet/fadctcp_dumbbell.py", line 467, in run_flow
+    receiver.wait(timeout=5)
+  File "/usr/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2045, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['mnexec', '-da', '1019977', 'python3', '<repo>/results/mininet-awsgpt-20261029-154553/pilot/DCTCP/flow_receiver.py', '--port', '30045', '--cc', 'dctcp']' timed out after 5 seconds
+Exception in thread Thread-123 (_runner):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "<repo>/mininet/fadctcp_dumbbell.py", line 706, in _runner
+    r = run_flow(net, fl, helper_paths, out_dir, long_sem, args)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/mininet/fadctcp_dumbbell.py", line 467, in run_flow
+    receiver.wait(timeout=5)
+  File "/usr/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2045, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['mnexec', '-da', '1019977', 'python3', '<repo>/results/mininet-awsgpt-20261029-154553/pilot/DCTCP/flow_receiver.py', '--port', '30071', '--cc', 'dctcp']' timed out after 5 seconds
+Exception in thread Thread-308 (_runner):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "<repo>/mininet/fadctcp_dumbbell.py", line 706, in _runner
+    r = run_flow(net, fl, helper_paths, out_dir, long_sem, args)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/mininet/fadctcp_dumbbell.py", line 467, in run_flow
+    receiver.wait(timeout=5)
+  File "/usr/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2045, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['mnexec', '-da', '1019977', 'python3', '<repo>/results/mininet-awsgpt-20261029-154553/pilot/DCTCP/flow_receiver.py', '--port', '20057', '--cc', 'dctcp']' timed out after 5 seconds
+*** Stopping network
+*** Stopping 0 controllers
+
+*** Stopping 2 links
+..
+*** Stopping 1 switches
+s1 
+*** Stopping 2 hosts
+h1 hsink 
+*** Done
+{
+  "cc_algo": "dctcp",
+  "protocol": "DCTCP",
+  "seed": 42,
+  "link_speed": "100Mbit",
+  "rtt_ms": 1.0,
+  "k_packets": 5,
+  "buffer_bytes": 4194304,
+  "max_queue_size": 1000,
+  "duration_s": 39.58,
+  "workload": {
+    "workload": "gpt-replay-run",
+    "truncated_at_s": 40,
+    "run": "pid5725",
+    "runs_available": 9,
+    "senders": 1,
+    "dilation": 2,
+    "idle_skipped_s": 93.0,
+    "flows_in_idle_phase_skipped": 12,
+    "max_flow_bytes": 0,
+    "replay_s": 39.58,
+    "flows": 684,
+    "flows_long_label": 519,
+    "flows_dropped_over_cap": 0,
+    "bytes_dropped_over_cap": 0,
+    "bytes_offered": 826580948,
+    "offered_mbps": 167.06,
+    "flows_per_s": 17.28
+  },
+  "short_flow_count": 164,
+  "long_flow_count": 516,
+  "afct_short_s": 0.14975260232317072,
+  "p95_fct_short_s": 0.49017640384999883,
+  "p99_fct_short_s": 1.8997037912500014,
+  "afct_long_s": 13.321562301728683,
+  "throughput_short_mbps": 0.5582890384221976,
+  "throughput_long_mbps": 0.7650929672238116,
+  "flow_results_csv": "<repo>/results/mininet-awsgpt-20261029-154553/pilot/DCTCP/flow_results.csv",
+  "queue_occupancy_csv": "<repo>/results/mininet-awsgpt-20261029-154553/pilot/DCTCP/queue_occupancy.csv",
+  "cc_check": {
+    "expected_cc": "dctcp",
+    "flows_with_other_cc_or_no_ecn": 0,
+    "examples": []
+  }
+}

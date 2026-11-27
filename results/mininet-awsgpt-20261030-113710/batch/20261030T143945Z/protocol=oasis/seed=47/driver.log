@@ -1,0 +1,85 @@
+*** GPT replay (run): 1 sender(s)
+*** Creating network
+*** Adding hosts:
+h1 hsink 
+*** Adding switches:
+s1 
+*** Adding links:
+(1000.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(1000.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(h1, s1) (1000.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(1000.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(hsink, s1) 
+*** Configuring hosts
+h1 hsink 
+*** Starting network
+*** Starting controller
+
+*** Starting 1 switches
+s1 ...(1000.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+(1000.00Mbit 0.500ms delay) *** Error: Warning: sch_htb: quantum of class 50001 is big. Consider r2q change.
+
+*** GPT replay window: {"workload": "gpt-replay-run", "truncated_at_s": null, "run": "pid23033", "runs_available": 9, "senders": 1, "dilation": 2, "idle_skipped_s": 89.0, "flows_in_idle_phase_skipped": 10, "max_flow_bytes": 0, "replay_s": 142.01, "flows": 1586, "flows_long_label": 1014, "flows_dropped_over_cap": 0, "bytes_dropped_over_cap": 0, "bytes_offered": 1145681050, "offered_mbps": 64.54, "flows_per_s": 11.17}
+*** Planned flows: 1586
+*** flow pool: 1586 of 1586 flows completed, 0 failed
+*** Stopping network
+*** Stopping 0 controllers
+
+*** Stopping 2 links
+..
+*** Stopping 1 switches
+s1 
+*** Stopping 2 hosts
+h1 hsink 
+*** Done
+{
+  "cc_algo": "oasis",
+  "protocol": "OASIS",
+  "seed": 47,
+  "link_speed": "100Mbit",
+  "rtt_ms": 1.0,
+  "k_packets": 5,
+  "buffer_bytes": 4194304,
+  "max_queue_size": 1000,
+  "duration_s": 142.01,
+  "workload": {
+    "workload": "gpt-replay-run",
+    "truncated_at_s": null,
+    "run": "pid23033",
+    "runs_available": 9,
+    "senders": 1,
+    "dilation": 2,
+    "idle_skipped_s": 89.0,
+    "flows_in_idle_phase_skipped": 10,
+    "max_flow_bytes": 0,
+    "replay_s": 142.01,
+    "flows": 1586,
+    "flows_long_label": 1014,
+    "flows_dropped_over_cap": 0,
+    "bytes_dropped_over_cap": 0,
+    "bytes_offered": 1145681050,
+    "offered_mbps": 64.54,
+    "flows_per_s": 11.17
+  },
+  "short_flow_count": 572,
+  "long_flow_count": 1014,
+  "afct_short_s": 0.02848935794163417,
+  "p95_fct_short_s": 0.05756400823593138,
+  "p99_fct_short_s": 0.2973138809204097,
+  "afct_long_s": 4.1877058695053915,
+  "throughput_short_mbps": 3.339659804036457,
+  "throughput_long_mbps": 13.669312932236865,
+  "flow_results_csv": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=47/flow_results.csv",
+  "queue_occupancy_csv": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=47/queue_occupancy.csv",
+  "start_lag_s": {
+    "p50": 0.0002,
+    "p99": 0.0005,
+    "max": 0.0027,
+    "flows_over_1s": 0
+  },
+  "cc_check": {
+    "expected_cc": "oasis",
+    "flows_with_other_cc_or_no_ecn": 0,
+    "examples": []
+  }
+}

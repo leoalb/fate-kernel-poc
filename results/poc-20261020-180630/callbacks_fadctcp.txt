@@ -1,0 +1,15 @@
+Attaching 9 probes...
+
+
+@fadctcp_cwnd_event: count 49386, average 516, total 25519120
+
+@fadctcp_ssthresh: count 6918, average 803, total 5560760
+
+@fadctcp_state: count 13837, average 655, total 9076472
+
+@fadctcp_update_alpha: count 83954, average 553, total 46442487
+
+
+
+
+

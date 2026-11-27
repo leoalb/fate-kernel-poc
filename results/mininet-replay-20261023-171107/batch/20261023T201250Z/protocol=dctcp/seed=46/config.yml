@@ -1,0 +1,14 @@
+protocol: DCTCP
+workload: gpt-replay
+link_speed: 100Mbit
+rtt_ms: 1.0
+k_packets: 5
+buffer_bytes: 4194304
+max_queue_size: 1000
+replay_window_s: 10
+replay_dilation: 12
+replay_max_flow_bytes: 20000000
+replay_min_mbps: 50
+replay_max_mbps: 95
+seed: 46
+output_dir: <repo>/results/mininet-replay-20261023-171107/batch/20261023T201250Z/protocol=dctcp/seed=46

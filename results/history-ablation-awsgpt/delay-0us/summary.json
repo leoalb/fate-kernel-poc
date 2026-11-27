@@ -1,0 +1,165 @@
+{
+ "threshold": 0.5,
+ "delay_us": 0.0,
+ "flows": 17041,
+ "flows_with_unfinished_history": 3228,
+ "share_with_unfinished_history": 0.18942550319816912,
+ "unfinished_by_lag": {
+  "flow_size1": 0.17974297283023297,
+  "flow_size2": 0.01772196467343466,
+  "flow_size3": 0.00868493633002758,
+  "flow_size4": 0.006455020245290769
+ },
+ "all_flows": {
+  "offline": {
+   "n": 17041,
+   "accuracy": 0.9776421571504019,
+   "short_to_long": 0.05978039853599024,
+   "long_to_short": 0.007176441474882455
+  },
+  "zero": {
+   "n": 17041,
+   "accuracy": 0.9776421571504019,
+   "short_to_long": 0.05978039853599024,
+   "long_to_short": 0.007176441474882455
+  },
+  "skip": {
+   "n": 17041,
+   "accuracy": 0.9776421571504019,
+   "short_to_long": 0.05978039853599024,
+   "long_to_short": 0.007176441474882455
+  },
+  "long": {
+   "n": 17041,
+   "accuracy": 0.9776421571504019,
+   "short_to_long": 0.05978039853599024,
+   "long_to_short": 0.007176441474882455
+  },
+  "all0": {
+   "n": 17041,
+   "accuracy": 0.9773487471392523,
+   "short_to_long": 0.06079707198047987,
+   "long_to_short": 0.007176441474882455
+  },
+  "all1": {
+   "n": 17041,
+   "accuracy": 0.9777008391526318,
+   "short_to_long": 0.05957706384709231,
+   "long_to_short": 0.007176441474882455
+  }
+ },
+ "flows_with_unfinished": {
+  "offline": {
+   "n": 3228,
+   "accuracy": 0.9789343246592317,
+   "short_to_long": 0.25,
+   "long_to_short": 0.0039946737683089215
+  },
+  "zero": {
+   "n": 3228,
+   "accuracy": 0.9789343246592317,
+   "short_to_long": 0.25,
+   "long_to_short": 0.0039946737683089215
+  },
+  "skip": {
+   "n": 3228,
+   "accuracy": 0.9789343246592317,
+   "short_to_long": 0.25,
+   "long_to_short": 0.0039946737683089215
+  },
+  "long": {
+   "n": 3228,
+   "accuracy": 0.9789343246592317,
+   "short_to_long": 0.25,
+   "long_to_short": 0.0039946737683089215
+  },
+  "all0": {
+   "n": 3228,
+   "accuracy": 0.9795539033457249,
+   "short_to_long": 0.24553571428571427,
+   "long_to_short": 0.0036617842876165113
+  },
+  "all1": {
+   "n": 3228,
+   "accuracy": 0.9789343246592317,
+   "short_to_long": 0.25,
+   "long_to_short": 0.0039946737683089215
+  }
+ },
+ "flows_without_unfinished": {
+  "offline": {
+   "n": 13813,
+   "accuracy": 0.977340186780569,
+   "short_to_long": 0.05070302513847465,
+   "long_to_short": 0.008224586029169865
+  },
+  "zero": {
+   "n": 13813,
+   "accuracy": 0.977340186780569,
+   "short_to_long": 0.05070302513847465,
+   "long_to_short": 0.008224586029169865
+  },
+  "skip": {
+   "n": 13813,
+   "accuracy": 0.977340186780569,
+   "short_to_long": 0.05070302513847465,
+   "long_to_short": 0.008224586029169865
+  },
+  "long": {
+   "n": 13813,
+   "accuracy": 0.977340186780569,
+   "short_to_long": 0.05070302513847465,
+   "long_to_short": 0.008224586029169865
+  },
+  "all0": {
+   "n": 13813,
+   "accuracy": 0.9768334177948309,
+   "short_to_long": 0.05198125266297401,
+   "long_to_short": 0.008334247176225463
+  },
+  "all1": {
+   "n": 13813,
+   "accuracy": 0.9774125823499602,
+   "short_to_long": 0.050489987217724755,
+   "long_to_short": 0.008224586029169865
+  }
+ },
+ "vs_offline": {
+  "offline": {
+   "decisions_changed": 0,
+   "decisions_changed_among_unfinished": 0,
+   "mean_abs_prob_diff_unfinished": 0.0,
+   "max_abs_prob_diff": 0.0
+  },
+  "zero": {
+   "decisions_changed": 0,
+   "decisions_changed_among_unfinished": 0,
+   "mean_abs_prob_diff_unfinished": 0.00042988061705832696,
+   "max_abs_prob_diff": 0.17570772767066956
+  },
+  "skip": {
+   "decisions_changed": 0,
+   "decisions_changed_among_unfinished": 0,
+   "mean_abs_prob_diff_unfinished": 0.00014704769948598612,
+   "max_abs_prob_diff": 0.05581265687942505
+  },
+  "long": {
+   "decisions_changed": 0,
+   "decisions_changed_among_unfinished": 0,
+   "mean_abs_prob_diff_unfinished": 4.900938169126042e-05,
+   "max_abs_prob_diff": 0.04791247844696045
+  },
+  "all0": {
+   "decisions_changed": 17,
+   "decisions_changed_among_unfinished": 2,
+   "mean_abs_prob_diff_unfinished": 0.0015095814090114144,
+   "max_abs_prob_diff": 0.33398890495300293
+  },
+  "all1": {
+   "decisions_changed": 1,
+   "decisions_changed_among_unfinished": 0,
+   "mean_abs_prob_diff_unfinished": 8.851135889577437e-05,
+   "max_abs_prob_diff": 0.20773333311080933
+  }
+ }
+}

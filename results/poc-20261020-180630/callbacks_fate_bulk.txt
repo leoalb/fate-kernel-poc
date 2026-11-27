@@ -1,0 +1,1 @@
+cc=fate class=2 bytes=1041235968 secs=10.002 mbps=832.8 retrans=0 cwnd=42 is_short=0 demoted=1 alpha_mean_q10=78 alpha_p50_q10=75 alpha_p90_q10=135 alpha_last_q10=87 cc_end=fate ecn=1 ecn_seen=0

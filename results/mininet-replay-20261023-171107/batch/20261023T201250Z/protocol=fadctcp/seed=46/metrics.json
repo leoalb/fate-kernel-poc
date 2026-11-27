@@ -1,0 +1,47 @@
+{
+  "cc_algo": "fadctcp",
+  "protocol": "FA-DCTCP",
+  "seed": 46,
+  "link_speed": "100Mbit",
+  "rtt_ms": 1.0,
+  "k_packets": 5,
+  "buffer_bytes": 4194304,
+  "max_queue_size": 1000,
+  "duration_s": 120,
+  "workload": {
+    "workload": "gpt-replay",
+    "senders": 8,
+    "window_start_trace_s": 150,
+    "window_trace_s": 10,
+    "dilation": 12,
+    "replay_s": 120,
+    "max_flow_bytes": 20000000,
+    "load_band_mbps": [
+      50,
+      95
+    ],
+    "eligible_slots": 8,
+    "flows": 938,
+    "flows_long_label": 556,
+    "flows_dropped_over_cap": 6,
+    "bytes_dropped_over_cap": 664628280,
+    "bytes_offered": 1319169525,
+    "offered_mbps": 87.94,
+    "flows_per_s": 7.82
+  },
+  "short_flow_count": 382,
+  "long_flow_count": 556,
+  "afct_short_s": 0.007825859562827225,
+  "p95_fct_short_s": 0.012631154299999997,
+  "p99_fct_short_s": 0.06012878425999999,
+  "afct_long_s": 1.1377341657158273,
+  "throughput_short_mbps": 1.1749987099080466,
+  "throughput_long_mbps": 22.498361006110077,
+  "flow_results_csv": "<repo>/results/mininet-replay-20261023-171107/batch/20261023T201250Z/protocol=fadctcp/seed=46/flow_results.csv",
+  "queue_occupancy_csv": "<repo>/results/mininet-replay-20261023-171107/batch/20261023T201250Z/protocol=fadctcp/seed=46/queue_occupancy.csv",
+  "cc_check": {
+    "expected_cc": "fadctcp",
+    "flows_with_other_cc_or_no_ecn": 0,
+    "examples": []
+  }
+}

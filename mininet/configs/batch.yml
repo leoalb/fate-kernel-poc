@@ -1,0 +1,12 @@
+# Batch runner configuration consumed by batch_experiment.py.
+config: mininet/configs/default.yml
+protocols:
+  - FA-DCTCP
+  - OASIS
+  - FATE
+  - DCTCP
+  - TCP
+seeds:
+  - 42
+  - 43
+output_root: mininet/results/batch

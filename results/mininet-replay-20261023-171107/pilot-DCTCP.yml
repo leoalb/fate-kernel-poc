@@ -1,0 +1,22 @@
+# Replay of the GPT flow trace (the workload the FATE model was trained on) instead of synthetic flows.
+# Every flow keeps its own size, class and feature row; start times are stretched by `replay_dilation`
+# (the 8 original senders offer ~1.2 Gbit/s; the dilated window offers 50-95 Mbit/s on the 100 Mbit link).
+#   replay window : 10 trace-seconds -> 120 s of replay, ~700-1000 flows
+#   slot choice   : non-overlapping 10 s slots whose offered load is in [replay_min_mbps, replay_max_mbps];
+#                   seed s uses eligible slot (s mod number of slots); same window for every protocol
+#   dropped flows : sizes above replay_max_flow_bytes (0.4 % of flows, 28 % of the trace's bytes) are skipped
+# Needs predictor/data/rows_test.f32 and gpt_replay_test.csv (README: "GPT replay").
+protocol: DCTCP
+workload: gpt-replay
+link_speed: 100Mbit
+rtt_ms: 1.0
+k_packets: 5
+buffer_bytes: 4194304
+max_queue_size: 1000
+replay_window_s: 4
+replay_dilation: 12
+replay_max_flow_bytes: 20000000
+replay_min_mbps: 50
+replay_max_mbps: 95
+seed: 43
+output_dir: <repo>/results/mininet-replay-20261023-171107/pilot/DCTCP

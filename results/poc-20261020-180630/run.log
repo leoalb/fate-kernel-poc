@@ -1,0 +1,227 @@
+
+=================== environment ===================
+Linux host 7.0.0-38-generic #38~24.04.4-Ubuntu SMP PREEMPT_DYNAMIC Mon Sep 14 16:37:11 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+model name	: Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz
+cpu governor: powersave
+nproc: 4   snd cpu 2  rcv cpu 3
+git: 8a39592 15 dirty files
+rows file: <repo>/predictor/data/rows_test.f32
+
+=================== load modules ===================
+[ 4161.712167] tcp_fate: per-socket state 32 of 104 bytes (ICSK_CA_PRIV_SIZE)
+net.ipv4.tcp_available_congestion_control = reno cubic fadctcp oasis fate dctcp
+
+=================== network namespaces ===================
+Warning: sch_htb: quantum of class 10010 is big. Consider r2q change.
+netns up: bottleneck 1gbit, ECN threshold K=20 packets
+
+=================== 1. FATE class hand-off self-test ===================
+--- default_class=0 (long), mark_mask=0x3
+PASS no mark                    cc=fate is_short=0 from_mark=0 (expected 0/0)
+PASS mark LONG (1)              cc=fate is_short=0 from_mark=1 (expected 0/1)
+PASS mark SHORT (2)             cc=fate is_short=1 from_mark=1 (expected 1/1)
+PASS mark invalid class (3)     cc=fate is_short=0 from_mark=0 (expected 0/0)
+PASS foreign mark bits only     cc=fate is_short=0 from_mark=0 (expected 0/0)
+PASS SHORT + foreign bits       cc=fate is_short=1 from_mark=1 (expected 1/1)
+PASS LONG + foreign bits        cc=fate is_short=0 from_mark=1 (expected 0/1)
+counters: pred_short=2 pred_long=2 unknown=10 demoted=0
+--- default_class=1 (short)
+PASS no mark                    cc=fate is_short=1 from_mark=0 (expected 1/0)
+PASS mark LONG (1)              cc=fate is_short=0 from_mark=1 (expected 0/1)
+PASS mark SHORT (2)             cc=fate is_short=1 from_mark=1 (expected 1/1)
+PASS mark invalid class (3)     cc=fate is_short=1 from_mark=0 (expected 1/0)
+PASS foreign mark bits only     cc=fate is_short=1 from_mark=0 (expected 1/0)
+PASS SHORT + foreign bits       cc=fate is_short=1 from_mark=1 (expected 1/1)
+PASS LONG + foreign bits        cc=fate is_short=0 from_mark=1 (expected 0/1)
+counters: pred_short=4 pred_long=4 unknown=20 demoted=0
+--- reactive demotion (short_flow_thresh=100 segments, 50 MB per flow)
+PASS demotion: predicted-short before=1 after=0 demoted=1 | predicted-long after=0 demoted=0 | demoted counter +1
+SELFTEST_FAILURES=0
+
+=================== 2. connect() / flow-setup cost (20000 connections x 3 reps, interleaved) ===================
+### rep=1 cc=cubic mode=none
+Terminated
+mode=none cc=cubic
+connect() n=20000 mean_ns=16302 p50_ns=14947 p90_ns=16285 p99_ns=33604 max_ns=1547883
+predict+mark+connect() n=20000 mean_ns=16343 p50_ns=14984 p90_ns=16323 p99_ns=33844 max_ns=1547926
+### rep=1 cc=fadctcp mode=none
+Terminated
+mode=none cc=fadctcp
+connect() n=20000 mean_ns=16452 p50_ns=14870 p90_ns=16770 p99_ns=32567 max_ns=2677406
+predict+mark+connect() n=20000 mean_ns=16486 p50_ns=14905 p90_ns=16805 p99_ns=32601 max_ns=2677440
+### rep=1 cc=oasis mode=none
+Terminated
+mode=none cc=oasis
+connect() n=20000 mean_ns=16210 p50_ns=14866 p90_ns=16374 p99_ns=30184 max_ns=1958787
+predict+mark+connect() n=20000 mean_ns=16255 p50_ns=14904 p90_ns=16415 p99_ns=30411 max_ns=1958822
+### rep=1 cc=fate mode=none
+Terminated
+mode=none cc=fate
+connect() n=20000 mean_ns=15333 p50_ns=14673 p90_ns=15321 p99_ns=23433 max_ns=453706
+predict+mark+connect() n=20000 mean_ns=15368 p50_ns=14707 p90_ns=15355 p99_ns=23470 max_ns=453742
+### rep=1 cc=fate mode=mark
+mode=mark cc=fate
+setsockopt(SO_MARK) n=20000 mean_ns=1647 p50_ns=1604 p90_ns=1638 p99_ns=1696 max_ns=133501
+connect() n=20000 mean_ns=15603 p50_ns=14846 p90_ns=15910 p99_ns=23410 max_ns=566946
+predict+mark+connect() n=20000 mean_ns=17271 p50_ns=16473 p90_ns=17553 p99_ns=25955 max_ns=568588
+### rep=1 cc=fate mode=predict
+mode=predict cc=fate
+predict  n=20000 mean_ns=4749 p50_ns=4708 p90_ns=5509 p99_ns=6662 max_ns=123313
+setsockopt(SO_MARK) n=20000 mean_ns=1710 p50_ns=1625 p90_ns=1656 p99_ns=1734 max_ns=276166
+connect() n=20000 mean_ns=16181 p50_ns=15509 p90_ns=16472 p99_ns=23734 max_ns=231538
+predict+mark+connect() n=20000 mean_ns=22640 p50_ns=21970 p90_ns=23414 p99_ns=45090 max_ns=314961
+### rep=2 cc=cubic mode=none
+Terminated
+mode=none cc=cubic
+connect() n=20000 mean_ns=18507 p50_ns=15061 p90_ns=17188 p99_ns=59614 max_ns=2155197
+predict+mark+connect() n=20000 mean_ns=18547 p50_ns=15101 p90_ns=17230 p99_ns=59657 max_ns=2155237
+### rep=2 cc=fadctcp mode=none
+Terminated
+mode=none cc=fadctcp
+connect() n=20000 mean_ns=15295 p50_ns=14659 p90_ns=15490 p99_ns=23321 max_ns=140051
+predict+mark+connect() n=20000 mean_ns=15330 p50_ns=14694 p90_ns=15525 p99_ns=23356 max_ns=140085
+### rep=2 cc=oasis mode=none
+Terminated
+mode=none cc=oasis
+connect() n=20000 mean_ns=15318 p50_ns=14638 p90_ns=15492 p99_ns=22895 max_ns=143222
+predict+mark+connect() n=20000 mean_ns=15357 p50_ns=14677 p90_ns=15531 p99_ns=22934 max_ns=143260
+### rep=2 cc=fate mode=none
+Terminated
+mode=none cc=fate
+connect() n=20000 mean_ns=15567 p50_ns=14840 p90_ns=15706 p99_ns=24164 max_ns=288422
+predict+mark+connect() n=20000 mean_ns=15609 p50_ns=14876 p90_ns=15744 p99_ns=24428 max_ns=288456
+### rep=2 cc=fate mode=mark
+mode=mark cc=fate
+setsockopt(SO_MARK) n=20000 mean_ns=1610 p50_ns=1552 p90_ns=1579 p99_ns=1677 max_ns=92880
+connect() n=20000 mean_ns=15514 p50_ns=14832 p90_ns=15776 p99_ns=23670 max_ns=186058
+predict+mark+connect() n=20000 mean_ns=17148 p50_ns=16406 p90_ns=17357 p99_ns=26878 max_ns=187582
+### rep=2 cc=fate mode=predict
+mode=predict cc=fate
+predict  n=20000 mean_ns=4742 p50_ns=4721 p90_ns=5508 p99_ns=6466 max_ns=162483
+setsockopt(SO_MARK) n=20000 mean_ns=1706 p50_ns=1639 p90_ns=1671 p99_ns=1733 max_ns=179641
+connect() n=20000 mean_ns=16162 p50_ns=15555 p90_ns=16204 p99_ns=23228 max_ns=165900
+predict+mark+connect() n=20000 mean_ns=22610 p50_ns=22013 p90_ns=23185 p99_ns=43714 max_ns=210904
+### rep=3 cc=cubic mode=none
+Terminated
+mode=none cc=cubic
+connect() n=20000 mean_ns=15090 p50_ns=14579 p90_ns=15194 p99_ns=19893 max_ns=149052
+predict+mark+connect() n=20000 mean_ns=15131 p50_ns=14617 p90_ns=15232 p99_ns=19932 max_ns=149085
+### rep=3 cc=fadctcp mode=none
+Terminated
+mode=none cc=fadctcp
+connect() n=20000 mean_ns=15411 p50_ns=14851 p90_ns=15436 p99_ns=21141 max_ns=165281
+predict+mark+connect() n=20000 mean_ns=15451 p50_ns=14891 p90_ns=15477 p99_ns=21187 max_ns=165316
+### rep=3 cc=oasis mode=none
+Terminated
+mode=none cc=oasis
+connect() n=20000 mean_ns=15210 p50_ns=14726 p90_ns=15206 p99_ns=20153 max_ns=137733
+predict+mark+connect() n=20000 mean_ns=15247 p50_ns=14762 p90_ns=15244 p99_ns=20196 max_ns=137767
+### rep=3 cc=fate mode=none
+Terminated
+mode=none cc=fate
+connect() n=20000 mean_ns=15116 p50_ns=14676 p90_ns=15139 p99_ns=20038 max_ns=177815
+predict+mark+connect() n=20000 mean_ns=15155 p50_ns=14713 p90_ns=15177 p99_ns=20080 max_ns=177855
+### rep=3 cc=fate mode=mark
+mode=mark cc=fate
+setsockopt(SO_MARK) n=20000 mean_ns=1610 p50_ns=1567 p90_ns=1595 p99_ns=1636 max_ns=95696
+connect() n=20000 mean_ns=15326 p50_ns=14839 p90_ns=15312 p99_ns=20441 max_ns=128407
+predict+mark+connect() n=20000 mean_ns=16965 p50_ns=16433 p90_ns=16906 p99_ns=22562 max_ns=130094
+### rep=3 cc=fate mode=predict
+mode=predict cc=fate
+predict  n=20000 mean_ns=4662 p50_ns=4682 p90_ns=5413 p99_ns=5926 max_ns=100849
+setsockopt(SO_MARK) n=20000 mean_ns=1677 p50_ns=1631 p90_ns=1659 p99_ns=1722 max_ns=101307
+connect() n=20000 mean_ns=16105 p50_ns=15618 p90_ns=16149 p99_ns=21980 max_ns=117715
+predict+mark+connect() n=20000 mean_ns=22444 p50_ns=22018 p90_ns=22967 p99_ns=31363 max_ns=127858
+
+=================== 3. congestion-control init() latency (kprobe, relative numbers only) ===================
+Terminated
+fadctcp: @init_ns: count 40400, average 473, total 19111024
+Terminated
+oasis: @init_ns: count 40400, average 480, total 19400681
+Terminated
+fate: @init_ns: count 40400, average 483, total 19536275
+
+=================== 4a. bulk transfer: throughput and kernel CPU per GB (no probes) ===================
+Terminated
+rep=1 dctcp: cc=dctcp class=0 bytes=990117888 secs=10.001 mbps=792.0 retrans=0 cwnd=39 is_short=0 demoted=0 alpha_mean_q10=60 alpha_p50_q10=41 alpha_p90_q10=117 alpha_last_q10=37 cc_end=dctcp ecn=1 ecn_seen=0
+Terminated
+rep=1 fadctcp: cc=fadctcp class=0 bytes=1031995392 secs=10.001 mbps=825.5 retrans=0 cwnd=41 is_short=0 demoted=0 alpha_mean_q10=71 alpha_p50_q10=58 alpha_p90_q10=136 alpha_last_q10=26 cc_end=fadctcp ecn=1 ecn_seen=0
+Terminated
+rep=1 oasis: cc=oasis class=0 bytes=1036189696 secs=10.002 mbps=828.8 retrans=0 cwnd=39 is_short=0 demoted=0 alpha_mean_q10=73 alpha_p50_q10=62 alpha_p90_q10=130 alpha_last_q10=45 cc_end=oasis ecn=1 ecn_seen=0
+Terminated
+rep=1 fate-long: cc=fate class=1 bytes=1026359296 secs=10.002 mbps=820.9 retrans=0 cwnd=47 is_short=0 demoted=0 alpha_mean_q10=62 alpha_p50_q10=53 alpha_p90_q10=107 alpha_last_q10=130 cc_end=fate ecn=1 ecn_seen=0
+rep=1 fate-short: cc=fate class=2 bytes=998703104 secs=10.002 mbps=798.8 retrans=0 cwnd=40 is_short=0 demoted=1 alpha_mean_q10=66 alpha_p50_q10=51 alpha_p90_q10=145 alpha_last_q10=49 cc_end=fate ecn=1 ecn_seen=0
+Terminated
+rep=2 dctcp: cc=dctcp class=0 bytes=1028063232 secs=10.001 mbps=822.4 retrans=0 cwnd=43 is_short=0 demoted=0 alpha_mean_q10=70 alpha_p50_q10=54 alpha_p90_q10=134 alpha_last_q10=93 cc_end=dctcp ecn=1 ecn_seen=0
+Terminated
+rep=2 fadctcp: cc=fadctcp class=0 bytes=1000472576 secs=10.001 mbps=800.3 retrans=0 cwnd=41 is_short=0 demoted=0 alpha_mean_q10=67 alpha_p50_q10=50 alpha_p90_q10=131 alpha_last_q10=32 cc_end=fadctcp ecn=1 ecn_seen=0
+Terminated
+rep=2 oasis: cc=oasis class=0 bytes=1026490368 secs=10.002 mbps=821.0 retrans=0 cwnd=41 is_short=0 demoted=0 alpha_mean_q10=73 alpha_p50_q10=71 alpha_p90_q10=120 alpha_last_q10=130 cc_end=oasis ecn=1 ecn_seen=0
+Terminated
+rep=2 fate-long: cc=fate class=1 bytes=1149698048 secs=10.002 mbps=919.6 retrans=0 cwnd=41 is_short=0 demoted=0 alpha_mean_q10=52 alpha_p50_q10=36 alpha_p90_q10=98 alpha_last_q10=93 cc_end=fate ecn=1 ecn_seen=0
+rep=2 fate-short: cc=fate class=2 bytes=1044840448 secs=10.002 mbps=835.7 retrans=0 cwnd=39 is_short=0 demoted=1 alpha_mean_q10=65 alpha_p50_q10=51 alpha_p90_q10=135 alpha_last_q10=41 cc_end=fate ecn=1 ecn_seen=0
+Terminated
+rep=3 dctcp: cc=dctcp class=0 bytes=966393856 secs=10.002 mbps=773.0 retrans=0 cwnd=37 is_short=0 demoted=0 alpha_mean_q10=59 alpha_p50_q10=41 alpha_p90_q10=122 alpha_last_q10=32 cc_end=dctcp ecn=1 ecn_seen=0
+Terminated
+rep=3 fadctcp: cc=fadctcp class=0 bytes=967966720 secs=10.001 mbps=774.3 retrans=0 cwnd=42 is_short=0 demoted=0 alpha_mean_q10=55 alpha_p50_q10=39 alpha_p90_q10=105 alpha_last_q10=28 cc_end=fadctcp ecn=1 ecn_seen=0
+Terminated
+rep=3 oasis: cc=oasis class=0 bytes=980156416 secs=10.001 mbps=784.1 retrans=0 cwnd=43 is_short=0 demoted=0 alpha_mean_q10=65 alpha_p50_q10=45 alpha_p90_q10=137 alpha_last_q10=21 cc_end=oasis ecn=1 ecn_seen=0
+Terminated
+rep=3 fate-long: cc=fate class=1 bytes=981336064 secs=10.003 mbps=784.8 retrans=0 cwnd=42 is_short=0 demoted=0 alpha_mean_q10=71 alpha_p50_q10=51 alpha_p90_q10=142 alpha_last_q10=36 cc_end=fate ecn=1 ecn_seen=0
+rep=3 fate-short: cc=fate class=2 bytes=1006239744 secs=10.000 mbps=805.0 retrans=0 cwnd=41 is_short=0 demoted=1 alpha_mean_q10=68 alpha_p50_q10=60 alpha_p90_q10=128 alpha_last_q10=105 cc_end=fate ecn=1 ecn_seen=0
+
+=================== 4b. per-callback latency under load (kprobe+kretprobe; compare ratios, not absolutes) ===================
+Terminated
+cc=dctcp class=0 bytes=1038417920 secs=10.006 mbps=830.3 retrans=0 cwnd=44 is_short=0 demoted=0 alpha_mean_q10=64 alpha_p50_q10=53 alpha_p90_q10=124 alpha_last_q10=89 cc_end=dctcp ecn=1 ecn_seen=0
+--- dctcp callbacks (stats: count, average ns, total ns)
+@dctcp_cwnd_event: count 51017, average 525, total 26806484
+@dctcp_ssthresh: count 7351, average 817, total 6011193
+@dctcp_state: count 14704, average 616, total 9062451
+@dctcp_update_alpha: count 86305, average 552, total 47713522
+Terminated
+cc=fadctcp class=0 bytes=1018757120 secs=10.001 mbps=814.9 retrans=0 cwnd=42 is_short=0 demoted=0 alpha_mean_q10=72 alpha_p50_q10=55 alpha_p90_q10=141 alpha_last_q10=95 cc_end=fadctcp ecn=1 ecn_seen=0
+--- fadctcp callbacks (stats: count, average ns, total ns)
+@fadctcp_cwnd_event: count 49386, average 516, total 25519120
+@fadctcp_ssthresh: count 6918, average 803, total 5560760
+@fadctcp_state: count 13837, average 655, total 9076472
+@fadctcp_update_alpha: count 83954, average 553, total 46442487
+Terminated
+cc=oasis class=0 bytes=1068236800 secs=10.000 mbps=854.6 retrans=0 cwnd=46 is_short=0 demoted=0 alpha_mean_q10=65 alpha_p50_q10=52 alpha_p90_q10=122 alpha_last_q10=39 cc_end=oasis ecn=1 ecn_seen=0
+--- oasis callbacks (stats: count, average ns, total ns)
+@oasis_cwnd_event: count 53893, average 537, total 28950299
+@oasis_ssthresh: count 8168, average 1050, total 8584522
+@oasis_state: count 16337, average 707, total 11561945
+@oasis_update_alpha: count 90330, average 569, total 51411436
+Terminated
+cc=fate class=2 bytes=1041235968 secs=10.002 mbps=832.8 retrans=0 cwnd=42 is_short=0 demoted=1 alpha_mean_q10=78 alpha_p50_q10=75 alpha_p90_q10=135 alpha_last_q10=87 cc_end=fate ecn=1 ecn_seen=0
+--- fate callbacks (stats: count, average ns, total ns)
+@fate_cwnd_event: count 51755, average 505, total 26147627
+@fate_ssthresh: count 7622, average 813, total 6201530
+@fate_state: count 15245, average 562, total 8568119
+@fate_update_alpha: count 87424, average 528, total 46238009
+
+=================== 5. memory footprint ===================
+--- kernel modules (bytes on disk / size output)
+-rw-rw-r-- 1 user user 721216 Oct 20 18:02 net/ipv4/tcp_fadctcp.ko
+-rw-rw-r-- 1 user user 741392 Oct 20 18:02 net/ipv4/tcp_fate.ko
+-rw-rw-r-- 1 user user 722480 Oct 20 18:02 net/ipv4/tcp_oasis.ko
+   text	   data	    bss	    dec	    hex	filename
+   2982	   1826	      0	   4808	   12c8	net/ipv4/tcp_fadctcp.ko
+   3327	   1858	      0	   5185	   1441	net/ipv4/tcp_oasis.ko
+   4592	   2102	     36	   6730	   1a4a	net/ipv4/tcp_fate.ko
+--- loaded module core sizes
+tcp_fate 16384 bytes
+tcp_oasis 12288 bytes
+tcp_fadctcp 12288 bytes
+--- per-socket congestion-control state
+[ 4161.712167] tcp_fate: per-socket state 32 of 104 bytes (ICSK_CA_PRIV_SIZE)
+--- userspace predictor
+-rw-rw-r-- 1 user user 268354 Oct  9 18:18 predictor/build/libfate.a
+-rwxrwxr-x 1 user user 270720 Oct  9 18:18 predictor/build/libfate.so
+   text	   data	    bss	    dec	    hex	filename
+ 255167	   1208	      8	 256383	  3e97f	predictor/build/libfate.so
+model nodes: FATE_NUM_NODES 20812
+
+=================== done ===================
+results in <repo>/results/poc-20261020-180630
+Terminated

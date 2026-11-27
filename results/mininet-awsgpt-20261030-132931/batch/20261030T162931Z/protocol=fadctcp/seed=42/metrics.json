@@ -1,0 +1,51 @@
+{
+  "cc_algo": "fadctcp",
+  "protocol": "FA-DCTCP",
+  "seed": 42,
+  "link_speed": "100Mbit",
+  "rtt_ms": 1.0,
+  "k_packets": 5,
+  "buffer_bytes": 4194304,
+  "max_queue_size": 1000,
+  "duration_s": 916.58,
+  "workload": {
+    "workload": "gpt-replay-run",
+    "truncated_at_s": null,
+    "run": "pid5725",
+    "runs_available": 9,
+    "senders": 1,
+    "dilation": 12,
+    "idle_skipped_s": 93.0,
+    "flows_in_idle_phase_skipped": 12,
+    "max_flow_bytes": 0,
+    "replay_s": 916.58,
+    "flows": 1782,
+    "flows_long_label": 1204,
+    "flows_dropped_over_cap": 0,
+    "bytes_dropped_over_cap": 0,
+    "bytes_offered": 1159715648,
+    "offered_mbps": 10.12,
+    "flows_per_s": 1.94
+  },
+  "short_flow_count": 578,
+  "long_flow_count": 1204,
+  "afct_short_s": 0.017004514235526222,
+  "p95_fct_short_s": 0.040306317806243885,
+  "p99_fct_short_s": 0.09444366931915288,
+  "afct_long_s": 3.618993498756244,
+  "throughput_short_mbps": 5.5612609985761745,
+  "throughput_long_mbps": 35.50828832596157,
+  "flow_results_csv": "<repo>/results/mininet-awsgpt-20261030-132931/batch/20261030T162931Z/protocol=fadctcp/seed=42/flow_results.csv",
+  "queue_occupancy_csv": "<repo>/results/mininet-awsgpt-20261030-132931/batch/20261030T162931Z/protocol=fadctcp/seed=42/queue_occupancy.csv",
+  "start_lag_s": {
+    "p50": 0.0002,
+    "p99": 0.0003,
+    "max": 0.0032,
+    "flows_over_1s": 0
+  },
+  "cc_check": {
+    "expected_cc": "fadctcp",
+    "flows_with_other_cc_or_no_ecn": 0,
+    "examples": []
+  }
+}

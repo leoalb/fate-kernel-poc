@@ -1,0 +1,20 @@
+--- kernel modules (bytes on disk / size output)
+-rw-rw-r-- 1 user user 721216 Oct 20 18:02 net/ipv4/tcp_fadctcp.ko
+-rw-rw-r-- 1 user user 741392 Oct 20 18:02 net/ipv4/tcp_fate.ko
+-rw-rw-r-- 1 user user 722480 Oct 20 18:02 net/ipv4/tcp_oasis.ko
+   text	   data	    bss	    dec	    hex	filename
+   2982	   1826	      0	   4808	   12c8	net/ipv4/tcp_fadctcp.ko
+   3327	   1858	      0	   5185	   1441	net/ipv4/tcp_oasis.ko
+   4592	   2102	     36	   6730	   1a4a	net/ipv4/tcp_fate.ko
+--- loaded module core sizes
+tcp_fate 16384 bytes
+tcp_oasis 12288 bytes
+tcp_fadctcp 12288 bytes
+--- per-socket congestion-control state
+[ 4161.712167] tcp_fate: per-socket state 32 of 104 bytes (ICSK_CA_PRIV_SIZE)
+--- userspace predictor
+-rw-rw-r-- 1 user user 268354 Oct  9 18:18 predictor/build/libfate.a
+-rwxrwxr-x 1 user user 270720 Oct  9 18:18 predictor/build/libfate.so
+   text	   data	    bss	    dec	    hex	filename
+ 255167	   1208	      8	 256383	  3e97f	predictor/build/libfate.so
+model nodes: FATE_NUM_NODES 20812

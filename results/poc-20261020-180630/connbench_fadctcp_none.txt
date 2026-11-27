@@ -1,0 +1,9 @@
+mode=none cc=fadctcp
+connect() n=20000 mean_ns=16452 p50_ns=14870 p90_ns=16770 p99_ns=32567 max_ns=2677406
+predict+mark+connect() n=20000 mean_ns=16486 p50_ns=14905 p90_ns=16805 p99_ns=32601 max_ns=2677440
+mode=none cc=fadctcp
+connect() n=20000 mean_ns=15295 p50_ns=14659 p90_ns=15490 p99_ns=23321 max_ns=140051
+predict+mark+connect() n=20000 mean_ns=15330 p50_ns=14694 p90_ns=15525 p99_ns=23356 max_ns=140085
+mode=none cc=fadctcp
+connect() n=20000 mean_ns=15411 p50_ns=14851 p90_ns=15436 p99_ns=21141 max_ns=165281
+predict+mark+connect() n=20000 mean_ns=15451 p50_ns=14891 p90_ns=15477 p99_ns=21187 max_ns=165316

@@ -1,0 +1,15 @@
+Attaching 9 probes...
+
+
+@dctcp_cwnd_event: count 51017, average 525, total 26806484
+
+@dctcp_ssthresh: count 7351, average 817, total 6011193
+
+@dctcp_state: count 14704, average 616, total 9062451
+
+@dctcp_update_alpha: count 86305, average 552, total 47713522
+
+
+
+
+

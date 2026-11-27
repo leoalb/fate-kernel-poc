@@ -1,0 +1,7 @@
+{
+  "runs": 36,
+  "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/analysis",
+  "plots": true,
+  "error_bars": "ci",
+  "confidence": 0.95
+}

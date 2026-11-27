@@ -1,0 +1,17 @@
+# Single experiment configuration consumed by fadctcp_dumbbell.py.
+protocol: FA-DCTCP
+link_speed: 100Mbit
+rtt_ms: 1.0
+# DCTCP/FA-DCTCP K translated into the RED ECN min threshold in packets.
+k_packets: 5
+buffer_bytes: 4194304
+max_queue_size: 1000
+short_senders: 10
+long_senders: 2
+short_flows: 100
+long_flows: 10
+short_size: 102400
+long_size: 1048576
+seed: 42
+duration: 30.0
+output_dir: mininet/results/single

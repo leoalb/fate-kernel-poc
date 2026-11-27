@@ -1,0 +1,476 @@
+{
+  "run_id": "20261030T143945Z",
+  "batch_config": "<repo>/results/mininet-awsgpt-20261030-113710/batch.yml",
+  "base_config": "<repo>/results/mininet-awsgpt-20261030-113710/awsgpt-run-replay.yml",
+  "runs": [
+    {
+      "protocol": "DCTCP",
+      "seed": 42,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=42",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=42/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=42/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FA-DCTCP",
+      "seed": 42,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=42",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=42/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=42/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "OASIS",
+      "seed": 42,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=42",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=42/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=42/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FATE",
+      "seed": 42,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=42",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=42/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=42/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "DCTCP",
+      "seed": 43,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=43",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=43/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=43/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FA-DCTCP",
+      "seed": 43,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=43",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=43/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=43/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "OASIS",
+      "seed": 43,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=43",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=43/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=43/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FATE",
+      "seed": 43,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=43",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=43/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=43/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "DCTCP",
+      "seed": 44,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=44",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=44/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=44/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FA-DCTCP",
+      "seed": 44,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=44",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=44/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=44/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "OASIS",
+      "seed": 44,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=44",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=44/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=44/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FATE",
+      "seed": 44,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=44",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=44/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=44/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "DCTCP",
+      "seed": 45,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=45",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=45/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=45/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FA-DCTCP",
+      "seed": 45,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=45",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=45/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=45/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "OASIS",
+      "seed": 45,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=45",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=45/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=45/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FATE",
+      "seed": 45,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=45",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=45/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=45/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "DCTCP",
+      "seed": 46,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=46",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=46/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=46/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FA-DCTCP",
+      "seed": 46,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=46",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=46/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=46/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "OASIS",
+      "seed": 46,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=46",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=46/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=46/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FATE",
+      "seed": 46,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=46",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=46/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=46/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "DCTCP",
+      "seed": 47,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=47",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=47/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=47/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FA-DCTCP",
+      "seed": 47,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=47",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=47/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=47/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "OASIS",
+      "seed": 47,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=47",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=47/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=47/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FATE",
+      "seed": 47,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=47",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=47/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=47/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "DCTCP",
+      "seed": 48,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=48",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=48/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=48/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FA-DCTCP",
+      "seed": 48,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=48",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=48/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=48/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "OASIS",
+      "seed": 48,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=48",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=48/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=48/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FATE",
+      "seed": 48,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=48",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=48/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=48/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "DCTCP",
+      "seed": 49,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=49",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=49/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=49/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FA-DCTCP",
+      "seed": 49,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=49",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=49/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=49/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "OASIS",
+      "seed": 49,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=49",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=49/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=49/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FATE",
+      "seed": 49,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=49",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=49/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=49/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "DCTCP",
+      "seed": 50,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=50",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=50/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=50/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FA-DCTCP",
+      "seed": 50,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=50",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=50/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=50/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "OASIS",
+      "seed": 50,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=50",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=50/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=50/config.yml"
+      ],
+      "returncode": 0
+    },
+    {
+      "protocol": "FATE",
+      "seed": 50,
+      "output_dir": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=50",
+      "config": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=50/config.yml",
+      "command": [
+        "/usr/bin/python3",
+        "<repo>/mininet/fadctcp_dumbbell.py",
+        "--config",
+        "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=50/config.yml"
+      ],
+      "returncode": 0
+    }
+  ],
+  "failures": 0
+}

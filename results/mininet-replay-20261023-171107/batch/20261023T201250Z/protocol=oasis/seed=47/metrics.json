@@ -1,0 +1,47 @@
+{
+  "cc_algo": "oasis",
+  "protocol": "OASIS",
+  "seed": 47,
+  "link_speed": "100Mbit",
+  "rtt_ms": 1.0,
+  "k_packets": 5,
+  "buffer_bytes": 4194304,
+  "max_queue_size": 1000,
+  "duration_s": 120,
+  "workload": {
+    "workload": "gpt-replay",
+    "senders": 8,
+    "window_start_trace_s": 160,
+    "window_trace_s": 10,
+    "dilation": 12,
+    "replay_s": 120,
+    "max_flow_bytes": 20000000,
+    "load_band_mbps": [
+      50,
+      95
+    ],
+    "eligible_slots": 8,
+    "flows": 933,
+    "flows_long_label": 533,
+    "flows_dropped_over_cap": 4,
+    "bytes_dropped_over_cap": 391125072,
+    "bytes_offered": 1299716643,
+    "offered_mbps": 86.65,
+    "flows_per_s": 7.78
+  },
+  "short_flow_count": 400,
+  "long_flow_count": 533,
+  "afct_short_s": 0.010386749482499999,
+  "p95_fct_short_s": 0.032080471099999806,
+  "p99_fct_short_s": 0.08449420963999997,
+  "afct_long_s": 1.3043323632439023,
+  "throughput_short_mbps": 1.0140908942076308,
+  "throughput_long_mbps": 22.826560676461213,
+  "flow_results_csv": "<repo>/results/mininet-replay-20261023-171107/batch/20261023T201250Z/protocol=oasis/seed=47/flow_results.csv",
+  "queue_occupancy_csv": "<repo>/results/mininet-replay-20261023-171107/batch/20261023T201250Z/protocol=oasis/seed=47/queue_occupancy.csv",
+  "cc_check": {
+    "expected_cc": "oasis",
+    "flows_with_other_cc_or_no_ecn": 0,
+    "examples": []
+  }
+}

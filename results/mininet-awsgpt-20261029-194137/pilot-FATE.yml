@@ -1,0 +1,24 @@
+# Replay of ONE run of the awsGPT workload (one test CSV = one run: the master process of a distributed GPT
+# fine-tuning job sending to 9 workers). Each flow keeps its size, true class and own feature row.
+#   replay_mode run     all flows of the run from a single sender; the seed selects the run (seed mod 9)
+#   replay_dilation 2   start times stretched x2 (original: ~24 flows/s on average in the active phase, ~12 here)
+#   link_speed 100Mbit  bottleneck (htb + RED/ECN on the switch->sink port); access_speed 1Gbit lets the single
+#                       sender exceed it, otherwise no queue forms at the switch
+#   idle start          the first ~90 s of every run carry ~10 tiny flows and are skipped (replay-keep-idle to keep)
+# Needs predictor/models/awsgpt-102400/{replay_trace.csv, rows_test.f32} and `make -C predictor MODEL_DIR=models/awsgpt-102400`.
+protocol: FATE
+workload: gpt-replay
+replay_mode: run
+flow_engine: pool        # one sender process + one sink process; per-flow processes cannot follow the opening burst
+fate_model_dir: predictor/models/awsgpt-102400
+link_speed: 300Mbit
+access_speed: 1000Mbit
+rtt_ms: 1.0
+k_packets: 5
+buffer_bytes: 4194304
+max_queue_size: 1000
+replay_dilation: 2
+replay_max_flow_bytes: 0
+seed: 42
+output_dir: <repo>/results/mininet-awsgpt-20261029-194137/pilot/FATE
+replay_max_s: 40

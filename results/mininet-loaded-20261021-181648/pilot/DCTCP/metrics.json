@@ -1,0 +1,26 @@
+{
+  "cc_algo": "dctcp",
+  "protocol": "DCTCP",
+  "seed": 42,
+  "link_speed": "50Mbit",
+  "rtt_ms": 1.0,
+  "k_packets": 5,
+  "buffer_bytes": 4194304,
+  "max_queue_size": 1000,
+  "duration_s": 15.0,
+  "short_flow_count": 300,
+  "long_flow_count": 6,
+  "afct_short_s": 0.07817022562666666,
+  "p95_fct_short_s": 0.17958098640000036,
+  "p99_fct_short_s": 0.4191840437799998,
+  "afct_long_s": 2.2143550715,
+  "throughput_short_mbps": 21.39246886380611,
+  "throughput_long_mbps": 19.442639388981878,
+  "flow_results_csv": "<repo>/results/mininet-loaded-20261021-181648/pilot/DCTCP/flow_results.csv",
+  "queue_occupancy_csv": "<repo>/results/mininet-loaded-20261021-181648/pilot/DCTCP/queue_occupancy.csv",
+  "cc_check": {
+    "expected_cc": "dctcp",
+    "flows_with_other_cc_or_no_ecn": 0,
+    "examples": []
+  }
+}

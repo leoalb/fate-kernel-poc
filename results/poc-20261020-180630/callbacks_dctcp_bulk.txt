@@ -1,0 +1,1 @@
+cc=dctcp class=0 bytes=1038417920 secs=10.006 mbps=830.3 retrans=0 cwnd=44 is_short=0 demoted=0 alpha_mean_q10=64 alpha_p50_q10=53 alpha_p90_q10=124 alpha_last_q10=89 cc_end=dctcp ecn=1 ecn_seen=0

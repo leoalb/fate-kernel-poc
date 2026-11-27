@@ -1,0 +1,15 @@
+Attaching 9 probes...
+
+
+@fate_cwnd_event: count 51755, average 505, total 26147627
+
+@fate_ssthresh: count 7622, average 813, total 6201530
+
+@fate_state: count 15245, average 562, total 8568119
+
+@fate_update_alpha: count 87424, average 528, total 46238009
+
+
+
+
+

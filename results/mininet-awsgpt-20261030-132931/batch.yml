@@ -1,0 +1,12 @@
+# Reduced batch for the dilation-12 check (3 protocols x 3 runs, ~15 min per run at 12x):
+#   sudo SKIP_PILOT=1 MIN_QUEUE=1 DILATION=12 LINK_SPEED=100Mbit BATCH=mininet/configs/awsgpt-run-batch-d12.yml scripts/mininet_awsgpt.sh
+config: <repo>/results/mininet-awsgpt-20261030-132931/awsgpt-run-replay.yml
+protocols:
+  - DCTCP
+  - FA-DCTCP
+  - FATE
+seeds:
+  - 42
+  - 43
+  - 44
+output_root: results/mininet-awsgpt

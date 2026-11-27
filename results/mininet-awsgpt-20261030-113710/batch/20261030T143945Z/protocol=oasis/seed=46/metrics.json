@@ -1,0 +1,51 @@
+{
+  "cc_algo": "oasis",
+  "protocol": "OASIS",
+  "seed": 46,
+  "link_speed": "100Mbit",
+  "rtt_ms": 1.0,
+  "k_packets": 5,
+  "buffer_bytes": 4194304,
+  "max_queue_size": 1000,
+  "duration_s": 156.78,
+  "workload": {
+    "workload": "gpt-replay-run",
+    "truncated_at_s": null,
+    "run": "pid14545",
+    "runs_available": 9,
+    "senders": 1,
+    "dilation": 2,
+    "idle_skipped_s": 87.0,
+    "flows_in_idle_phase_skipped": 10,
+    "max_flow_bytes": 0,
+    "replay_s": 156.78,
+    "flows": 1855,
+    "flows_long_label": 1224,
+    "flows_dropped_over_cap": 0,
+    "bytes_dropped_over_cap": 0,
+    "bytes_offered": 1148975976,
+    "offered_mbps": 58.63,
+    "flows_per_s": 11.83
+  },
+  "short_flow_count": 631,
+  "long_flow_count": 1224,
+  "afct_short_s": 0.06169365778589022,
+  "p95_fct_short_s": 0.20801782608032227,
+  "p99_fct_short_s": 0.8114774703979547,
+  "afct_long_s": 7.393495596701802,
+  "throughput_short_mbps": 3.6005908416897436,
+  "throughput_long_mbps": 13.189883254154903,
+  "flow_results_csv": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=46/flow_results.csv",
+  "queue_occupancy_csv": "<repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=46/queue_occupancy.csv",
+  "start_lag_s": {
+    "p50": 0.0002,
+    "p99": 0.0003,
+    "max": 0.0011,
+    "flows_over_1s": 0
+  },
+  "cc_check": {
+    "expected_cc": "oasis",
+    "flows_with_other_cc_or_no_ecn": 0,
+    "examples": []
+  }
+}

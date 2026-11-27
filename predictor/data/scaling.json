@@ -1,0 +1,18 @@
+{
+ "index": 4825.0,
+ "time": 398879997.0,
+ "previous_flow_time": 1164084.0,
+ "agg_net_in": 6489593496.0,
+ "agg_net_out": 8675001318.0,
+ "cpu": 678.13,
+ "ram": 1.0,
+ "disk_read": 1663823872.0,
+ "disk_write": 493896.0,
+ "memory_read": 1095175584.0,
+ "tt_kcache": 0.998409,
+ "stime_ticks": 28159.0,
+ "tt_sendto": 2.090402,
+ "first_call": 407552.0,
+ "flow_frequency": 83.33333333333333,
+ "flow_size": 796090128.0
+}

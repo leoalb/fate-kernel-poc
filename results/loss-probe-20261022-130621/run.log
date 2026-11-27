@@ -1,0 +1,49 @@
+netns up: bottleneck 100mbit, ECN threshold K=20 packets, forward-path loss 0.5%
+variant,rep,mbps,retrans,cwnd_mean,ssthresh_end,cc_end,ecn
+dctcp,1,92.3,318,59.5,18,dctcp,1
+fadctcp-alpha,1,96.7,297,87.1,98,fadctcp,1
+fadctcp-halve,1,92.4,260,59.8,36,fadctcp,1
+oasis-alpha,1,96.9,424,87.6,99,oasis,1
+oasis-halve,1,92.4,362,54.9,35,oasis,1
+fate-alpha,1,96.9,382,87.5,71,fate,1
+fate-halve,1,93.4,305,58.1,28,fate,1
+dctcp,2,95.4,141,70.3,14,dctcp,1
+fadctcp-alpha,2,96.5,385,91.8,96,fadctcp,1
+fadctcp-halve,2,93.4,322,58.3,63,fadctcp,1
+oasis-alpha,2,96.4,316,89.5,95,oasis,1
+oasis-halve,2,91.8,312,53.6,33,oasis,1
+fate-alpha,2,96.5,340,80.1,93,fate,1
+fate-halve,2,92.6,358,52.3,36,fate,1
+dctcp,3,93.5,333,54.7,36,dctcp,1
+fadctcp-alpha,3,96.7,309,88.1,73,fadctcp,1
+fadctcp-halve,3,89.3,322,54.4,21,fadctcp,1
+oasis-alpha,3,96.8,305,86.6,96,oasis,1
+oasis-halve,3,93.5,282,57.4,24,oasis,1
+fate-alpha,3,96.7,336,89.6,98,fate,1
+fate-halve,3,92.3,367,54.1,36,fate,1
+dctcp,4,90.6,280,53.9,37,dctcp,1
+fadctcp-alpha,4,96.8,355,92.4,102,fadctcp,1
+fadctcp-halve,4,93.2,328,56.4,36,fadctcp,1
+oasis-alpha,4,96.9,359,86.9,99,oasis,1
+oasis-halve,4,90.4,348,56.0,65,oasis,1
+fate-alpha,4,96.3,368,87.7,91,fate,1
+fate-halve,4,90.8,337,52.9,37,fate,1
+dctcp,5,94.3,300,57.5,36,dctcp,1
+fadctcp-alpha,5,96.7,378,88.9,94,fadctcp,1
+fadctcp-halve,5,94.3,321,57.6,17,fadctcp,1
+oasis-alpha,5,96.7,288,91.6,92,oasis,1
+oasis-halve,5,92.2,340,54.3,20,oasis,1
+fate-alpha,5,96.9,358,89.4,94,fate,1
+fate-halve,5,91.6,359,52.0,10,fate,1
+
+variant         Mbit/s median retrans median mean cwnd (pkts)  CC at end  (n)
+dctcp                      94            300             57.5      dctcp  (5)
+fadctcp-alpha              97            355             88.9    fadctcp  (5)
+fadctcp-halve              93            322             57.6    fadctcp  (5)
+oasis-alpha                97            316             87.6      oasis  (5)
+oasis-halve                92            340             54.9      oasis  (5)
+fate-alpha                 97            358             87.7       fate  (5)
+fate-halve                 92            358             52.9       fate  (5)
+
+Expected: *-halve rows close to dctcp (mean cwnd, throughput); *-alpha rows keep a larger window. A CC at end of '*-reno' means ECN was not negotiated.
+results in <repo>/results/loss-probe-20261022-130621

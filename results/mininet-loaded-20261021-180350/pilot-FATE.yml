@@ -1,0 +1,21 @@
+# Loaded dumbbell: ~64 % offered load on a 50 Mbit bottleneck, so a queue builds and
+# ECN marking happens. (default.yml and the smoke run offer ~5 Mbit/s on 100 Mbit, where all
+# protocols give identical FCTs.) The link is 50 Mbit rather than 100 so that the number
+# of flows, each started as two Python processes, stays within what 4 cores can launch.
+#   short: 600 x 100 KiB over 30 s  ~ 16 Mbit/s
+#   long : 12 x 5 MiB over 30 s     ~ 16 Mbit/s (at most 2 concurrent, set by the driver)
+protocol: FATE
+link_speed: 50Mbit
+rtt_ms: 1.0
+k_packets: 5
+buffer_bytes: 4194304
+max_queue_size: 1000
+short_senders: 10
+long_senders: 2
+short_flows: 300
+long_flows: 6
+short_size: 102400
+long_size: 5242880
+seed: 42
+duration: 15.0
+output_dir: <repo>/results/mininet-loaded-20261021-180350/pilot/FATE

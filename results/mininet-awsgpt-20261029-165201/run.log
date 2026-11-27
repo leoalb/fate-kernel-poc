@@ -1,0 +1,14 @@
+loss_response(fadctcp) = 0
+loss_response(oasis) = 0
+loss_response(fate) = 0
+kernel 7.0.0-38-generic; output <repo>/results/mininet-awsgpt-20261029-165201
+
+=================== pilot (first 40 replay seconds of one run) ===================
+GPT replay window: {"workload": "gpt-replay-run", "truncated_at_s": 40, "run": "pid5725", "runs_available": 9, "senders": 1, "dilation": 2, "idle_skipped_s": 93.0, "flows_in_idle_phase_skipped": 12, "max_flow_bytes": 0, "replay_s": 39.58, "flows": 684, "flows_long_label": 519, "flows_dropped_over_cap": 0, "bytes_dropped_over_cap
+DCTCP     flows done 684  AFCT short 175.9 ms  p99 2124.6 ms  AFCT long 15.12 s  queue max/p95/mean 841/563/170.5 pkts  start lag p50/p99/max 0.45/7.20/7.4 s
+  PROBLEM: flows start late: p99 7.2 s, max 7.4 s after plan (the host cannot launch flows fast enough)
+GPT replay window: {"workload": "gpt-replay-run", "truncated_at_s": 40, "run": "pid5725", "runs_available": 9, "senders": 1, "dilation": 2, "idle_skipped_s": 93.0, "flows_in_idle_phase_skipped": 12, "max_flow_bytes": 0, "replay_s": 39.58, "flows": 684, "flows_long_label": 519, "flows_dropped_over_cap": 0, "bytes_dropped_over_cap
+FATE      flows done 684  AFCT short 181.7 ms  p99 2062.1 ms  AFCT long 14.85 s  queue max/p95/mean 734/545/164.3 pkts  start lag p50/p99/max 0.39/6.68/6.9 s
+  PROBLEM: flows start late: p99 6.7 s, max 6.9 s after plan (the host cannot launch flows fast enough)
+
+PILOT FAILED: not starting the batch. See <repo>/results/mininet-awsgpt-20261029-165201/pilot-*.log.

@@ -1,0 +1,19 @@
+# Batch for the awsGPT run replay: every protocol on the same run for each seed (seed mod 9 selects the run).
+#   sudo scripts/mininet_awsgpt.sh      (pilot gate first; 9 runs x 4 protocols, ~3 min each ~ 110 min)
+config: <repo>/results/mininet-awsgpt-20261029-194137/awsgpt-run-replay.yml
+protocols:
+  - DCTCP
+  - FA-DCTCP
+  - OASIS
+  - FATE
+seeds:
+  - 42
+  - 43
+  - 44
+  - 45
+  - 46
+  - 47
+  - 48
+  - 49
+  - 50
+output_root: results/mininet-awsgpt

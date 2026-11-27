@@ -1,0 +1,13 @@
+overrides: link_speed=300Mbit dilation=default
+loss_response(fadctcp) = 0
+loss_response(oasis) = 0
+loss_response(fate) = 0
+kernel 7.0.0-38-generic; output <repo>/results/mininet-awsgpt-20261029-170644
+
+=================== pilot (first 40 replay seconds of one run) ===================
+GPT replay window: {"workload": "gpt-replay-run", "truncated_at_s": 40, "run": "pid5725", "runs_available": 9, "senders": 1, "dilation": 2, "idle_skipped_s": 93.0, "flows_in_idle_phase_skipped": 12, "max_flow_bytes": 0, "replay_s": 39.58, "flows": 684, "flows_long_label": 519, "flows_dropped_over_cap": 0, "bytes_dropped_over_cap
+DCTCP     flows done 684  AFCT short 16.3 ms  p99 210.9 ms  AFCT long 3.51 s  queue max/p95/mean 482/392/50.6 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+GPT replay window: {"workload": "gpt-replay-run", "truncated_at_s": 40, "run": "pid5725", "runs_available": 9, "senders": 1, "dilation": 2, "idle_skipped_s": 93.0, "flows_in_idle_phase_skipped": 12, "max_flow_bytes": 0, "replay_s": 39.58, "flows": 684, "flows_long_label": 519, "flows_dropped_over_cap": 0, "bytes_dropped_over_cap
+FATE      flows done 684  AFCT short 16.4 ms  p99 210.7 ms  AFCT long 3.51 s  queue max/p95/mean 481/390/50.6 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+pilot OK
+PILOT_ONLY set: stopping before the batch. Results in <repo>/results/mininet-awsgpt-20261029-170644

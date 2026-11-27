@@ -1,0 +1,179 @@
+overrides: link_speed=100Mbit dilation=default
+loss_response(fadctcp) = 0
+loss_response(oasis) = 0
+loss_response(fate) = 0
+kernel 7.0.0-38-generic; output <repo>/results/mininet-awsgpt-20261030-113710
+
+=================== pilot (first 40 replay seconds of one run) ===================
+GPT replay window: {"workload": "gpt-replay-run", "truncated_at_s": 40, "run": "pid5725", "runs_available": 9, "senders": 1, "dilation": 2, "idle_skipped_s": 93.0, "flows_in_idle_phase_skipped": 12, "max_flow_bytes": 0, "replay_s": 39.58, "flows": 684, "flows_long_label": 519, "flows_dropped_over_cap": 0, "bytes_dropped_over_cap
+DCTCP     flows done 684  AFCT short 143.5 ms  p99 1400.0 ms  AFCT long 14.87 s  queue max/p95/mean 637/543/154.2 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+GPT replay window: {"workload": "gpt-replay-run", "truncated_at_s": 40, "run": "pid5725", "runs_available": 9, "senders": 1, "dilation": 2, "idle_skipped_s": 93.0, "flows_in_idle_phase_skipped": 12, "max_flow_bytes": 0, "replay_s": 39.58, "flows": 684, "flows_long_label": 519, "flows_dropped_over_cap": 0, "bytes_dropped_over_cap
+FATE      flows done 684  AFCT short 143.1 ms  p99 1399.2 ms  AFCT long 14.87 s  queue max/p95/mean 642/545/153.4 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+pilot OK
+
+=================== batch ===================
+[ok] DCTCP seed=42 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=42
+[ok] FA-DCTCP seed=42 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=42
+[ok] OASIS seed=42 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=42
+[ok] FATE seed=42 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=42
+[ok] DCTCP seed=43 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=43
+[ok] FA-DCTCP seed=43 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=43
+[ok] OASIS seed=43 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=43
+[ok] FATE seed=43 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=43
+[ok] DCTCP seed=44 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=44
+[ok] FA-DCTCP seed=44 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=44
+[ok] OASIS seed=44 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=44
+[ok] FATE seed=44 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=44
+[ok] DCTCP seed=45 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=45
+[ok] FA-DCTCP seed=45 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=45
+[ok] OASIS seed=45 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=45
+[ok] FATE seed=45 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=45
+[ok] DCTCP seed=46 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=46
+[ok] FA-DCTCP seed=46 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=46
+[ok] OASIS seed=46 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=46
+[ok] FATE seed=46 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=46
+[ok] DCTCP seed=47 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=47
+[ok] FA-DCTCP seed=47 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=47
+[ok] OASIS seed=47 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=47
+[ok] FATE seed=47 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=47
+[ok] DCTCP seed=48 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=48
+[ok] FA-DCTCP seed=48 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=48
+[ok] OASIS seed=48 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=48
+[ok] FATE seed=48 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=48
+[ok] DCTCP seed=49 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=49
+[ok] FA-DCTCP seed=49 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=49
+[ok] OASIS seed=49 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=49
+[ok] FATE seed=49 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=49
+[ok] DCTCP seed=50 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=dctcp/seed=50
+[ok] FA-DCTCP seed=50 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fadctcp/seed=50
+[ok] OASIS seed=50 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=oasis/seed=50
+[ok] FATE seed=50 -> <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z/protocol=fate/seed=50
+runs: 36, failures: 0
+
+=================== per-run sanity gate ===================
+protocol=dctcp/seed=42             DCTCP     flows done 1782  AFCT short 52.4 ms  p99 1052.9 ms  AFCT long 6.88 s  queue max/p95/mean 642/516/78.5 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=dctcp/seed=43             DCTCP     flows done 1875  AFCT short 153.5 ms  p99 2481.2 ms  AFCT long 19.12 s  queue max/p95/mean 1447/1297/315.9 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=dctcp/seed=44             DCTCP     flows done 1822  AFCT short 143.6 ms  p99 1597.8 ms  AFCT long 18.38 s  queue max/p95/mean 1244/1134/284.9 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=dctcp/seed=45             DCTCP     flows done 1822  AFCT short 66.9 ms  p99 1319.9 ms  AFCT long 6.54 s  queue max/p95/mean 582/422/77.0 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=dctcp/seed=46             DCTCP     flows done 1855  AFCT short 61.7 ms  p99 811.4 ms  AFCT long 7.39 s  queue max/p95/mean 643/514/84.5 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=dctcp/seed=47             DCTCP     flows done 1586  AFCT short 28.0 ms  p99 297.3 ms  AFCT long 4.19 s  queue max/p95/mean 163/125/38.1 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=dctcp/seed=48             DCTCP     flows done 1969  AFCT short 64.0 ms  p99 907.9 ms  AFCT long 6.57 s  queue max/p95/mean 736/556/81.3 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=dctcp/seed=49             DCTCP     flows done 2402  AFCT short 313.0 ms  p99 4719.6 ms  AFCT long 21.70 s  queue max/p95/mean 1725/1559/430.4 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=dctcp/seed=50             DCTCP     flows done 1830  AFCT short 105.0 ms  p99 1110.1 ms  AFCT long 15.80 s  queue max/p95/mean 1376/1014/228.2 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fadctcp/seed=42           FA-DCTCP  flows done 1782  AFCT short 52.2 ms  p99 1052.3 ms  AFCT long 6.87 s  queue max/p95/mean 645/517/78.6 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fadctcp/seed=43           FA-DCTCP  flows done 1875  AFCT short 153.3 ms  p99 2475.1 ms  AFCT long 19.12 s  queue max/p95/mean 1438/1295/318.1 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fadctcp/seed=44           FA-DCTCP  flows done 1822  AFCT short 143.4 ms  p99 1596.8 ms  AFCT long 18.38 s  queue max/p95/mean 1246/1133/286.0 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fadctcp/seed=45           FA-DCTCP  flows done 1822  AFCT short 67.3 ms  p99 1320.4 ms  AFCT long 6.54 s  queue max/p95/mean 583/421/77.3 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fadctcp/seed=46           FA-DCTCP  flows done 1855  AFCT short 61.9 ms  p99 811.7 ms  AFCT long 7.39 s  queue max/p95/mean 634/516/85.0 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fadctcp/seed=47           FA-DCTCP  flows done 1586  AFCT short 28.1 ms  p99 297.1 ms  AFCT long 4.18 s  queue max/p95/mean 163/125/38.1 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fadctcp/seed=48           FA-DCTCP  flows done 1969  AFCT short 63.7 ms  p99 908.0 ms  AFCT long 6.57 s  queue max/p95/mean 740/556/81.2 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fadctcp/seed=49           FA-DCTCP  flows done 2402  AFCT short 313.0 ms  p99 4718.1 ms  AFCT long 21.70 s  queue max/p95/mean 1727/1558/431.3 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fadctcp/seed=50           FA-DCTCP  flows done 1830  AFCT short 105.4 ms  p99 1110.1 ms  AFCT long 15.80 s  queue max/p95/mean 1373/1015/229.1 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fate/seed=42              FATE      flows done 1782  AFCT short 52.7 ms  p99 1051.4 ms  AFCT long 6.88 s  queue max/p95/mean 637/518/78.5 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fate/seed=43              FATE      flows done 1875  AFCT short 153.2 ms  p99 2477.8 ms  AFCT long 19.11 s  queue max/p95/mean 1447/1298/314.9 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fate/seed=44              FATE      flows done 1822  AFCT short 143.6 ms  p99 1600.9 ms  AFCT long 18.40 s  queue max/p95/mean 1246/1138/286.4 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fate/seed=45              FATE      flows done 1822  AFCT short 67.4 ms  p99 1320.8 ms  AFCT long 6.54 s  queue max/p95/mean 587/421/77.0 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fate/seed=46              FATE      flows done 1855  AFCT short 61.8 ms  p99 811.2 ms  AFCT long 7.40 s  queue max/p95/mean 638/515/85.2 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fate/seed=47              FATE      flows done 1586  AFCT short 28.4 ms  p99 297.2 ms  AFCT long 4.19 s  queue max/p95/mean 165/124/38.0 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fate/seed=48              FATE      flows done 1969  AFCT short 64.0 ms  p99 909.0 ms  AFCT long 6.57 s  queue max/p95/mean 739/557/81.3 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fate/seed=49              FATE      flows done 2402  AFCT short 313.3 ms  p99 4709.2 ms  AFCT long 21.70 s  queue max/p95/mean 1725/1560/430.2 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=fate/seed=50              FATE      flows done 1830  AFCT short 105.6 ms  p99 1105.2 ms  AFCT long 15.81 s  queue max/p95/mean 1367/1015/227.7 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=oasis/seed=42             OASIS     flows done 1782  AFCT short 52.4 ms  p99 1052.8 ms  AFCT long 6.88 s  queue max/p95/mean 647/517/78.3 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=oasis/seed=43             OASIS     flows done 1875  AFCT short 153.0 ms  p99 2481.5 ms  AFCT long 19.11 s  queue max/p95/mean 1445/1298/318.9 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=oasis/seed=44             OASIS     flows done 1822  AFCT short 143.5 ms  p99 1595.3 ms  AFCT long 18.38 s  queue max/p95/mean 1256/1134/284.7 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=oasis/seed=45             OASIS     flows done 1822  AFCT short 66.9 ms  p99 1319.2 ms  AFCT long 6.53 s  queue max/p95/mean 585/422/76.8 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=oasis/seed=46             OASIS     flows done 1855  AFCT short 61.7 ms  p99 811.5 ms  AFCT long 7.39 s  queue max/p95/mean 639/514/84.9 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=oasis/seed=47             OASIS     flows done 1586  AFCT short 28.5 ms  p99 297.3 ms  AFCT long 4.19 s  queue max/p95/mean 165/124/38.1 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=oasis/seed=48             OASIS     flows done 1969  AFCT short 64.2 ms  p99 908.5 ms  AFCT long 6.57 s  queue max/p95/mean 739/556/81.6 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=oasis/seed=49             OASIS     flows done 2402  AFCT short 313.4 ms  p99 4718.1 ms  AFCT long 21.71 s  queue max/p95/mean 1732/1562/430.9 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+protocol=oasis/seed=50             OASIS     flows done 1830  AFCT short 104.9 ms  p99 1109.6 ms  AFCT long 15.80 s  queue max/p95/mean 1369/1014/227.0 pkts  start lag p50/p99/max 0.00/0.00/0.0 s
+runs with problems: 0
+
+=================== per-size-bucket comparison vs DCTCP ===================
+protocols: ['dctcp', 'fadctcp', 'fate', 'oasis']; seeds with all protocols: [42, 43, 44, 45, 46, 47, 48, 49, 50]
+
+Replay windows (identical for every protocol of a seed):
+
+| seed | window / run | flows | long-label | offered Mbit/s | dropped >cap | CC check bad (all protocols) |
+|---|---|---|---|---|---|---|
+| 42 | pid5725 | 1782 | 1204 | 60.73 | 0 | 0 |
+| 43 | pid67168 | 1875 | 1495 | 62.0 | 0 | 0 |
+| 44 | pid82447 | 1822 | 1408 | 61.82 | 0 | 0 |
+| 45 | pid13124 | 1822 | 1232 | 61.08 | 0 | 0 |
+| 46 | pid14545 | 1855 | 1224 | 58.63 | 0 | 0 |
+| 47 | pid23033 | 1586 | 1014 | 64.54 | 0 | 0 |
+| 48 | pid24402 | 1969 | 1328 | 58.18 | 0 | 0 |
+| 49 | pid27223 | 2402 | 1806 | 59.75 | 0 | 0 |
+| 50 | pid45626 | 1830 | 1412 | 58.1 | 0 | 0 |
+
+Per size bucket, mean over seeds (flows per run, mean FCT in ms, p99 FCT in ms, mean slowdown):
+
+| bucket | protocol | flows/run | mean FCT | median FCT | p99 FCT | mean slowdown |
+|---|---|---|---|---|---|---|
+| <1 KB | dctcp | 312 | 44.7 | 3.6 | 370 | 44.1 |
+| <1 KB | fadctcp | 312 | 44.8 | 3.6 | 371 | 44.1 |
+| <1 KB | fate | 312 | 44.7 | 3.6 | 372 | 44.1 |
+| <1 KB | oasis | 312 | 44.7 | 3.6 | 370 | 44.1 |
+| 1 KB-100 KiB | dctcp | 224 | 193.0 | 31.7 | 3161 | 48.4 |
+| 1 KB-100 KiB | fadctcp | 224 | 193.0 | 30.9 | 3164 | 48.3 |
+| 1 KB-100 KiB | fate | 224 | 193.5 | 31.7 | 3161 | 48.5 |
+| 1 KB-100 KiB | oasis | 224 | 193.2 | 32.0 | 3166 | 48.4 |
+| 100 KiB-1.4 MB | dctcp | 1273 | 10544.6 | 1805.4 | 54376 | 215.1 |
+| 100 KiB-1.4 MB | fadctcp | 1273 | 10542.1 | 1810.7 | 54324 | 215.1 |
+| 100 KiB-1.4 MB | fate | 1273 | 10548.2 | 1816.8 | 54366 | 215.2 |
+| 100 KiB-1.4 MB | oasis | 1273 | 10546.4 | 1812.9 | 54405 | 215.1 |
+| 1.4-10 MB | dctcp | 60 | 45460.1 | 48517.2 | 67827 | 234.9 |
+| 1.4-10 MB | fadctcp | 60 | 45467.1 | 48629.0 | 67819 | 235.0 |
+| 1.4-10 MB | fate | 60 | 45482.5 | 48695.3 | 67890 | 235.1 |
+| 1.4-10 MB | oasis | 60 | 45460.0 | 48627.3 | 67819 | 234.9 |
+| >=10 MB | dctcp | 14 | 69491.3 | 69798.0 | 81482 | 51.2 |
+| >=10 MB | fadctcp | 14 | 69494.8 | 69777.1 | 81282 | 51.2 |
+| >=10 MB | fate | 14 | 69497.5 | 69816.9 | 81321 | 51.2 |
+| >=10 MB | oasis | 14 | 69483.0 | 69739.9 | 81221 | 51.2 |
+
+Paired relative change vs DCTCP, per-run mean FCT / mean slowdown (negative = faster), 95 % t-interval:
+
+| bucket | protocol | n seeds | mean FCT | mean slowdown |
+|---|---|---|---|---|
+| <1 KB | fadctcp | 9 | +0.2% ±0.2 | +0.2% ±0.2 |
+| <1 KB | fate | 9 | +0.1% ±0.1 | +0.1% ±0.1 |
+| <1 KB | oasis | 9 | +0.1% ±0.2 | +0.1% ±0.2 |
+| 1 KB-100 KiB | fadctcp | 9 | -0.0% ±0.3 | -0.2% ±0.4 |
+| 1 KB-100 KiB | fate | 9 | +0.4% ±0.4 | +0.4% ±0.6 |
+| 1 KB-100 KiB | oasis | 9 | +0.1% ±0.5 | +0.2% ±0.7 |
+| 100 KiB-1.4 MB | fadctcp | 9 | -0.1% ±0.1 | -0.1% ±0.1 |
+| 100 KiB-1.4 MB | fate | 9 | +0.0% ±0.0 | +0.0% ±0.0 |
+| 100 KiB-1.4 MB | oasis | 9 | -0.0% ±0.0 | -0.0% ±0.0 |
+| 1.4-10 MB | fadctcp | 9 | +0.0% ±0.1 | +0.0% ±0.1 |
+| 1.4-10 MB | fate | 9 | +0.0% ±0.1 | +0.1% ±0.1 |
+| 1.4-10 MB | oasis | 9 | -0.0% ±0.0 | -0.0% ±0.0 |
+| >=10 MB | fadctcp | 9 | +0.0% ±0.0 | +0.0% ±0.0 |
+| >=10 MB | fate | 9 | +0.0% ±0.0 | +0.0% ±0.0 |
+| >=10 MB | oasis | 9 | -0.0% ±0.0 | -0.0% ±0.0 |
+
+FATE classification of the replayed flows (from their own telemetry): 16943 flows, long predicted short 87 (0.51 % of all), short predicted long 294 (1.74 %), SO_MARK failures 0
+
+=================== vs FA-DCTCP ===================
+Paired relative change vs FA-DCTCP, per-run mean FCT / mean slowdown (negative = faster), 95 % t-interval:
+
+| bucket | protocol | n seeds | mean FCT | mean slowdown |
+|---|---|---|---|---|
+| <1 KB | dctcp | 9 | -0.2% ±0.2 | -0.2% ±0.2 |
+| <1 KB | fate | 9 | -0.0% ±0.1 | -0.0% ±0.1 |
+| <1 KB | oasis | 9 | -0.1% ±0.2 | -0.1% ±0.2 |
+| 1 KB-100 KiB | dctcp | 9 | +0.0% ±0.3 | +0.2% ±0.4 |
+| 1 KB-100 KiB | fate | 9 | +0.4% ±0.4 | +0.6% ±0.6 |
+| 1 KB-100 KiB | oasis | 9 | +0.2% ±0.6 | +0.4% ±0.7 |
+| 100 KiB-1.4 MB | dctcp | 9 | +0.1% ±0.1 | +0.1% ±0.1 |
+| 100 KiB-1.4 MB | fate | 9 | +0.1% ±0.1 | +0.1% ±0.1 |
+| 100 KiB-1.4 MB | oasis | 9 | +0.1% ±0.1 | +0.1% ±0.1 |
+| 1.4-10 MB | dctcp | 9 | -0.0% ±0.1 | -0.0% ±0.1 |
+| 1.4-10 MB | fate | 9 | +0.0% ±0.1 | +0.0% ±0.1 |
+| 1.4-10 MB | oasis | 9 | -0.0% ±0.1 | -0.0% ±0.1 |
+| >=10 MB | dctcp | 9 | -0.0% ±0.0 | -0.0% ±0.0 |
+| >=10 MB | fate | 9 | -0.0% ±0.0 | -0.0% ±0.0 |
+| >=10 MB | oasis | 9 | -0.0% ±0.0 | -0.0% ±0.0 |
+
+FATE classification of the replayed flows (from their own telemetry): 16943 flows, long predicted short 87 (0.51 % of all), short predicted long 294 (1.74 %), SO_MARK failures 0
+
+results in <repo>/results/mininet-awsgpt-20261030-113710/batch/20261030T143945Z

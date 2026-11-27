@@ -1,0 +1,23 @@
+# Batch for the loaded experiment: every protocol on the same flow plan for each seed.
+#   sudo scripts/mininet_loaded.sh      (pilot gate first; ~35 min with 10 seeds)
+# TCP/cubic is deliberately not included: the RED+ECN bottleneck drops non-ECT packets
+# (SYNs included), so cubic is not a fair baseline here (first 3-seed run: 25x worse AFCT,
+# 40-60 % of its flows fell back to non-ECN after a dropped SYN).
+config: mininet/configs/loaded.yml
+protocols:
+  - DCTCP
+  - FA-DCTCP
+  - OASIS
+  - FATE
+seeds:
+  - 42
+  - 43
+  - 44
+  - 45
+  - 46
+  - 47
+  - 48
+  - 49
+  - 50
+  - 51
+output_root: results/mininet-loaded

@@ -1,0 +1,4 @@
+# Only needed for model export, row preparation and the parity test.
+# The compiled predictor (libfate) and the kernel module need none of these.
+xgboost>=2.0
+numpy

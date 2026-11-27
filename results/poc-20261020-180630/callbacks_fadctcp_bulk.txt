@@ -1,0 +1,1 @@
+cc=fadctcp class=0 bytes=1018757120 secs=10.001 mbps=814.9 retrans=0 cwnd=42 is_short=0 demoted=0 alpha_mean_q10=72 alpha_p50_q10=55 alpha_p90_q10=141 alpha_last_q10=95 cc_end=fadctcp ecn=1 ecn_seen=0

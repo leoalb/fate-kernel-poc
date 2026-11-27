@@ -1,0 +1,15 @@
+protocol: FA-DCTCP
+workload: gpt-replay
+replay_mode: run
+flow_engine: pool
+fate_model_dir: predictor/models/awsgpt-102400
+link_speed: 100Mbit
+access_speed: 1000Mbit
+rtt_ms: 1.0
+k_packets: 5
+buffer_bytes: 4194304
+max_queue_size: 1000
+replay_dilation: 12
+replay_max_flow_bytes: 0
+seed: 44
+output_dir: <repo>/results/mininet-awsgpt-20261030-132931/batch/20261030T162931Z/protocol=fadctcp/seed=44

@@ -1,0 +1,9 @@
+mode=none cc=fate
+connect() n=20000 mean_ns=15333 p50_ns=14673 p90_ns=15321 p99_ns=23433 max_ns=453706
+predict+mark+connect() n=20000 mean_ns=15368 p50_ns=14707 p90_ns=15355 p99_ns=23470 max_ns=453742
+mode=none cc=fate
+connect() n=20000 mean_ns=15567 p50_ns=14840 p90_ns=15706 p99_ns=24164 max_ns=288422
+predict+mark+connect() n=20000 mean_ns=15609 p50_ns=14876 p90_ns=15744 p99_ns=24428 max_ns=288456
+mode=none cc=fate
+connect() n=20000 mean_ns=15116 p50_ns=14676 p90_ns=15139 p99_ns=20038 max_ns=177815
+predict+mark+connect() n=20000 mean_ns=15155 p50_ns=14713 p90_ns=15177 p99_ns=20080 max_ns=177855

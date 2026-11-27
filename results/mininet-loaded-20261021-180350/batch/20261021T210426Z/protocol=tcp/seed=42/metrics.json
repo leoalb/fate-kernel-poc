@@ -1,0 +1,28 @@
+{
+  "cc_algo": "cubic",
+  "protocol": "TCP",
+  "seed": 42,
+  "link_speed": "50Mbit",
+  "rtt_ms": 1.0,
+  "k_packets": 5,
+  "buffer_bytes": 4194304,
+  "max_queue_size": 1000,
+  "duration_s": 30.0,
+  "short_flow_count": 600,
+  "long_flow_count": 12,
+  "afct_short_s": 2.4606796431666664,
+  "p95_fct_short_s": 8.850013255799999,
+  "p99_fct_short_s": 20.13305156735993,
+  "afct_long_s": 6.116031448,
+  "throughput_short_mbps": 12.549688885654303,
+  "throughput_long_mbps": 17.76751953957744,
+  "flow_results_csv": "<repo>/results/mininet-loaded-20261021-180350/batch/20261021T210426Z/protocol=tcp/seed=42/flow_results.csv",
+  "queue_occupancy_csv": "<repo>/results/mininet-loaded-20261021-180350/batch/20261021T210426Z/protocol=tcp/seed=42/queue_occupancy.csv",
+  "cc_check": {
+    "expected_cc": "cubic",
+    "flows_with_other_cc_or_no_ecn": 347,
+    "examples": [
+      "cubic/ecn=0"
+    ]
+  }
+}
